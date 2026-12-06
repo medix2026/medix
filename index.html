@@ -2705,9 +2705,9 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
     <script>
         const firebaseConfig = {
             apiKey: "AIzaSyC9TDnm98rLYGmrbF51OjQp4u4I0zOxu18",
-            authDomain: "medsys-rsudpg.firebaseapp.com",
-            projectId: "medsys-rsudpg",
-            storageBucket: "medsys-rsudpg.firebasestorage.app",
+            authDomain: "medix-rsudpg.firebaseapp.com",
+            projectId: "medix-rsudpg",
+            storageBucket: "medix-rsudpg.firebasestorage.app",
             messagingSenderId: "180949383110",
             appId: "1:180949383110:web:cdda6afad7c54c555e24c7",
             measurementId: "G-MZ45688DDB"
@@ -8471,9 +8471,10 @@ body { overflow-x: hidden !important; }
   }
 
   function decorateTable(table){
-    if(!table.tHead || table.dataset.medsysFiltersReady==='1') return;
+    const headerRow = table?.tHead?.rows?.[0];
+    if(!headerRow || !headerRow.cells || table.dataset.medsysFiltersReady==='1') return;
     table.dataset.medsysFiltersReady='1'; table.classList.add('medsys-filterable-table');
-    Array.from(table.tHead.rows[0].cells).forEach((th,i)=>{
+    Array.from(headerRow.cells).forEach((th,i)=>{
       if(!isFilterableHeader(th.innerText)) return;
       th.classList.add('medsys-filter-th');
       const b=document.createElement('button'); b.type='button'; b.className='medsys-filter-btn'; b.dataset.col=i; b.title='Filter kolom'; b.setAttribute('aria-label','Filter '+norm(th.innerText)); b.innerHTML='<i class="fa-solid fa-filter"></i>';
@@ -8495,7 +8496,7 @@ body { overflow-x: hidden !important; }
   function init(){ document.querySelectorAll('table').forEach(decorateTable); }
   document.addEventListener('click',e=>{if(popup&&!popup.contains(e.target)&&!e.target.closest('.medsys-filter-btn'))closePopup();});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closePopup();});
-  window.addEventListener('resize',()=>{if(popup&&activeTable){const btn=activeTable.tHead.rows[0].cells[activeCol]?.querySelector('.medsys-filter-btn');if(btn)positionPopup(btn);}});
+  window.addEventListener('resize',()=>{if(popup&&activeTable){const btn=activeTable.tHead?.rows?.[0]?.cells?.[activeCol]?.querySelector('.medsys-filter-btn');if(btn)positionPopup(btn);}});
   window.medsysSetTableFilter=function(tableId,col,vals){ const table=document.getElementById(tableId); if(!table)return; const arr=Array.isArray(vals)?vals:[]; getState(table).filters.set(Number(col),new Set(arr.map(norm))); apply(table); };
   window.medsysClearTableFilters=function(tableId){ const table=document.getElementById(tableId); if(!table)return; getState(table).filters.clear(); apply(table); };
   window.medsysSortTableColumn=function(tableId,col,desc){ const table=document.getElementById(tableId); if(!table)return; sortColumn(table,Number(col),!!desc); };

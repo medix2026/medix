@@ -1,5 +1,5 @@
-const CACHE_VERSION = 'medsys-cache-v4';
-const APP_SHELL = ['./', './index.html', './logo.png'];
+const CACHE_VERSION = 'medsys-cache-v2-medix2026';
+const APP_SHELL = ['./', './index.html', './logo.png', './manifest.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

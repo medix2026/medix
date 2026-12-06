@@ -1,7 +1,8 @@
 {
-  "name": "MEDIX - RSUD Pondokgede",
-  "short_name": "MEDIX",
-  "start_url": "/",
+  "name": "MEDSYS - Medical Equipment Management System | RSUD Pondokgede",
+  "short_name": "MEDSYS",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b0f19",
   "theme_color": "#0b0f19",

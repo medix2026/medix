@@ -1,17 +1,17 @@
-<!-- MEDSYS FINAL BUILD: 2026-09-14 -->
+<!-- MEDIX FINAL BUILD: 2026-09-14 -->
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="medsys-version" content="MEDSYS-2026.09-FINAL-STABLE-6">
-    <title>MEDSYS - RSUD Pondokgede</title>
+    <meta name="medix-version" content="MEDIX-2026.09-FINAL-STABLE-6">
+    <title>MEDIX - RSUD Pondokgede</title>
     
     <link class="no-print" rel="icon" type="image/png" href="logo.png">
     
     <!-- PWA Manifest & Theme Color -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#0f766e" id="medsys-theme-color">
+    <meta name="theme-color" content="#0f766e" id="medix-theme-color">
     
     <!-- Core UI & Icon Libraries -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -317,7 +317,7 @@
             overflow-y:auto !important; overflow-x:hidden !important; resize:vertical;
         }
         /* ==========================================================
-           MEDSYS APP SCROLLBAR — tipis, selalu terlihat, tanpa nuansa
+           MEDIX APP SCROLLBAR — tipis, selalu terlihat, tanpa nuansa
            scrollbar browser yang besar. Dipakai untuk area aplikasi utama.
            ========================================================== */
         html {
@@ -406,28 +406,28 @@
         }
 
 /* ==========================================================
-   MEDSYS APP DIALOG - GANTI NATIVE BROWSER CONFIRM
+   MEDIX APP DIALOG - GANTI NATIVE BROWSER CONFIRM
    ========================================================== */
-#medsys-confirm-dialog, #medsys-input-dialog { position:fixed; inset:0; z-index:1000000; display:flex; align-items:center; justify-content:center; padding:1rem; background:rgba(15,23,42,.52); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
-#medsys-confirm-dialog.hidden, #medsys-input-dialog.hidden { display:none !important; }
-.medsys-dialog-card { width:min(430px,calc(100vw - 32px)); border:1px solid rgba(94,234,212,.9); border-radius:22px; background:#f0fdf4; color:#0f172a; box-shadow:0 28px 70px rgba(15,23,42,.28); overflow:hidden; transform:translateY(8px) scale(.98); opacity:0; animation:medsysDialogIn .18s ease-out forwards; }
-.medsys-dialog-head { display:flex; align-items:center; gap:12px; padding:16px 18px 12px; }
-.medsys-dialog-icon { width:42px; height:42px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex:0 0 auto; background:#fef2f2; color:#e11d48; border:1px solid #fecdd3; }
-.medsys-dialog-title { font-size:13px; font-weight:900; letter-spacing:.01em; margin:0; }
-.medsys-dialog-message { margin:0; padding:0 18px 16px 72px; font-size:12px; line-height:1.65; color:#475569; font-weight:600; white-space:pre-wrap; }
-.medsys-dialog-actions { display:flex; justify-content:flex-end; gap:8px; padding:12px 18px 16px; border-top:1px solid #ccfbf1; background:rgba(236,253,245,.72); }
-.medsys-dialog-btn { min-width:86px; border:0; border-radius:12px; padding:9px 14px; font-size:11px; font-weight:800; cursor:pointer; transition:transform .15s ease,box-shadow .15s ease,background .15s ease; }
-.medsys-dialog-btn:hover { transform:translateY(-1px); }
-.medsys-dialog-btn:active { transform:translateY(0); }
-.medsys-dialog-cancel { background:#fff; color:#475569; border:1px solid #cbd5e1; }
-.medsys-dialog-ok { color:#fff; background:linear-gradient(135deg,#e11d48,#be123c); box-shadow:0 8px 18px rgba(225,29,72,.22); }
-.medsys-dialog-ok.is-safe { background:linear-gradient(135deg,#0d9488,#059669); box-shadow:0 8px 18px rgba(13,148,136,.22); }
-@keyframes medsysDialogIn { to { transform:translateY(0) scale(1); opacity:1; } }
-body.dark-mode #medsys-confirm-dialog, body.dark-mode #medsys-input-dialog { background:rgba(2,6,23,.70); }
-body.dark-mode .medsys-dialog-card { background:#111827; border-color:rgba(94,234,212,.25); color:#f8fafc; }
-body.dark-mode .medsys-dialog-message { color:#cbd5e1; }
-body.dark-mode .medsys-dialog-actions { background:#0f172a; border-color:rgba(255,255,255,.08); }
-body.dark-mode .medsys-dialog-cancel { background:#1e293b; color:#e2e8f0; border-color:#334155; }
+#medix-confirm-dialog, #medix-input-dialog { position:fixed; inset:0; z-index:1000000; display:flex; align-items:center; justify-content:center; padding:1rem; background:rgba(15,23,42,.52); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
+#medix-confirm-dialog.hidden, #medix-input-dialog.hidden { display:none !important; }
+.medix-dialog-card { width:min(430px,calc(100vw - 32px)); border:1px solid rgba(94,234,212,.9); border-radius:22px; background:#f0fdf4; color:#0f172a; box-shadow:0 28px 70px rgba(15,23,42,.28); overflow:hidden; transform:translateY(8px) scale(.98); opacity:0; animation:medixDialogIn .18s ease-out forwards; }
+.medix-dialog-head { display:flex; align-items:center; gap:12px; padding:16px 18px 12px; }
+.medix-dialog-icon { width:42px; height:42px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex:0 0 auto; background:#fef2f2; color:#e11d48; border:1px solid #fecdd3; }
+.medix-dialog-title { font-size:13px; font-weight:900; letter-spacing:.01em; margin:0; }
+.medix-dialog-message { margin:0; padding:0 18px 16px 72px; font-size:12px; line-height:1.65; color:#475569; font-weight:600; white-space:pre-wrap; }
+.medix-dialog-actions { display:flex; justify-content:flex-end; gap:8px; padding:12px 18px 16px; border-top:1px solid #ccfbf1; background:rgba(236,253,245,.72); }
+.medix-dialog-btn { min-width:86px; border:0; border-radius:12px; padding:9px 14px; font-size:11px; font-weight:800; cursor:pointer; transition:transform .15s ease,box-shadow .15s ease,background .15s ease; }
+.medix-dialog-btn:hover { transform:translateY(-1px); }
+.medix-dialog-btn:active { transform:translateY(0); }
+.medix-dialog-cancel { background:#fff; color:#475569; border:1px solid #cbd5e1; }
+.medix-dialog-ok { color:#fff; background:linear-gradient(135deg,#e11d48,#be123c); box-shadow:0 8px 18px rgba(225,29,72,.22); }
+.medix-dialog-ok.is-safe { background:linear-gradient(135deg,#0d9488,#059669); box-shadow:0 8px 18px rgba(13,148,136,.22); }
+@keyframes medixDialogIn { to { transform:translateY(0) scale(1); opacity:1; } }
+body.dark-mode #medix-confirm-dialog, body.dark-mode #medix-input-dialog { background:rgba(2,6,23,.70); }
+body.dark-mode .medix-dialog-card { background:#111827; border-color:rgba(94,234,212,.25); color:#f8fafc; }
+body.dark-mode .medix-dialog-message { color:#cbd5e1; }
+body.dark-mode .medix-dialog-actions { background:#0f172a; border-color:rgba(255,255,255,.08); }
+body.dark-mode .medix-dialog-cancel { background:#1e293b; color:#e2e8f0; border-color:#334155; }
     
 /* Dashboard utama: semua kartu statistik memakai ukuran yang sama. */
 #dashboard-stat-grid {
@@ -467,9 +467,9 @@ body.dark-mode .medsys-dialog-cancel { background:#1e293b; color:#e2e8f0; border
 /* Equipment di Dashboard adalah shortcut yang tampil persis seperti kartu statistik lain. */
 </style>
 
-<style id="medsys-pro-app-shell-v11">
+<style id="medix-pro-app-shell-v11">
 /* =========================================================
-   MEDSYS v11 — Pro App Shell / Responsive UX
+   MEDIX v11 — Pro App Shell / Responsive UX
    Desktop: persistent sidebar. Tablet: drawer. Mobile: bottom nav.
    Horizontal scrolling is reserved for genuinely wide data tables.
    ========================================================= */
@@ -507,8 +507,8 @@ body { overflow:hidden !important; }
     width:calc(100% - 17rem) !important;
   }
   #main-content-area > header { padding-left:1.5rem !important; }
-  #medsys-mobile-bottom-nav { display:none !important; }
-  #medsys-mobile-backdrop { display:none !important; }
+  #medix-mobile-bottom-nav { display:none !important; }
+  #medix-mobile-backdrop { display:none !important; }
 }
 
 /* Tablet drawer */
@@ -585,7 +585,7 @@ body { overflow:hidden !important; }
   #master-table-scroll td:nth-child(8)::before { content:'Kartu Pemeliharaan'; }
 
   /* Bottom navigation */
-  #medsys-mobile-bottom-nav {
+  #medix-mobile-bottom-nav {
     position:fixed;
     left:.6rem; right:.6rem; bottom:.6rem;
     height:64px;
@@ -601,19 +601,19 @@ body { overflow:hidden !important; }
     box-shadow:0 14px 35px rgba(15,23,42,.16), 0 2px 8px rgba(13,148,136,.08);
     z-index:200;
   }
-  #medsys-mobile-bottom-nav button {
+  #medix-mobile-bottom-nav button {
     border:0; background:transparent; border-radius:15px;
     color:#64748b; font-weight:800; font-size:8px;
     display:flex; flex-direction:column; align-items:center; justify-content:center;
     gap:4px; min-width:0; cursor:pointer; transition:.18s ease;
   }
-  #medsys-mobile-bottom-nav button i { font-size:16px; }
-  #medsys-mobile-bottom-nav button.active {
+  #medix-mobile-bottom-nav button i { font-size:16px; }
+  #medix-mobile-bottom-nav button.active {
     background:linear-gradient(135deg,#d1fae5,#ccfbf1);
     color:#0f766e;
     box-shadow:inset 0 0 0 1px rgba(20,184,166,.12);
   }
-  #medsys-mobile-bottom-nav button.hidden { display:none !important; }
+  #medix-mobile-bottom-nav button.hidden { display:none !important; }
 
   /* Tablet + phone: keep technician quick action available in the drawer.
      Visibility is still controlled by renderSidebarByPermission(). */
@@ -641,14 +641,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 /* Print never shows app navigation. */
 @media print {
   body { overflow:visible !important; }
-  #app-sidebar, #medsys-mobile-bottom-nav { display:none !important; }
+  #app-sidebar, #medix-mobile-bottom-nav { display:none !important; }
   #main-content-area { margin:0 !important; width:100% !important; overflow:visible !important; height:auto !important; }
 }
 </style>
 
 
-<style id="medsys-final-account-footer-fix">
-/* MEDSYS FINAL — account/logout footer: always visible inside tablet/mobile drawer. */
+<style id="medix-final-account-footer-fix">
+/* MEDIX FINAL — account/logout footer: always visible inside tablet/mobile drawer. */
 #app-sidebar > div:first-child {
   position:relative !important;
   overflow:hidden !important;
@@ -657,7 +657,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 #app-sidebar > div:first-child > div:first-child {
   padding-bottom:150px !important;
 }
-#app-sidebar .medsys-sidebar-footer {
+#app-sidebar .medix-sidebar-footer {
   position:absolute !important;
   left:0 !important;
   right:0 !important;
@@ -670,14 +670,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 @media (max-width:767px) {
   #app-sidebar { z-index:500 !important; }
-  #app-sidebar .medsys-sidebar-footer {
+  #app-sidebar .medix-sidebar-footer {
     padding-bottom:calc(.7rem + env(safe-area-inset-bottom)) !important;
   }
 }
 </style>
 
-<style id="medsys-final-drawer-fix">
-/* MEDSYS FINAL — Tablet/Mobile drawer accessibility fix.
+<style id="medix-final-drawer-fix">
+/* MEDIX FINAL — Tablet/Mobile drawer accessibility fix.
    Keep the menu list scrollable while pinning the account/logout footer
    inside the drawer viewport so it can never be pushed below the fold. */
 #app-sidebar > div:first-child {
@@ -741,9 +741,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 
 
-<style id="medsys-final-production-overrides">
+<style id="medix-final-production-overrides">
 /* ============================================================
-   MEDSYS FINAL PRODUCTION OVERRIDES
+   MEDIX FINAL PRODUCTION OVERRIDES
    Fix: sidebar overlay/collapse, single page scrollbar,
    theme icon semantics, complete dark surfaces, EM/PM table.
    ============================================================ */
@@ -796,10 +796,10 @@ body {
     margin-left:17rem !important;
     width:calc(100% - 17rem) !important;
   }
-  body.medsys-sidebar-collapsed #app-sidebar {
+  body.medix-sidebar-collapsed #app-sidebar {
     transform:translateX(-100%) !important;
   }
-  body.medsys-sidebar-collapsed #main-content-area {
+  body.medix-sidebar-collapsed #main-content-area {
     margin-left:0 !important;
     width:100% !important;
   }
@@ -820,13 +820,13 @@ body {
     margin-left:0 !important;
     width:100% !important;
   }
-  #medsys-mobile-backdrop {
+  #medix-mobile-backdrop {
     z-index:450 !important;
   }
-  #medsys-mobile-bottom-nav {
+  #medix-mobile-bottom-nav {
     z-index:440 !important;
   }
-  body.medsys-drawer-open #app-sidebar {
+  body.medix-drawer-open #app-sidebar {
     transform:translateX(0) !important;
   }
 }
@@ -853,11 +853,11 @@ body {
   border-top:1px solid #e2e8f0 !important;
   box-shadow:0 -8px 20px rgba(15,23,42,.05) !important;
 }
-#app-sidebar .medsys-sidebar-footer,
-#app-sidebar .medsys-sidebar-footer * {
+#app-sidebar .medix-sidebar-footer,
+#app-sidebar .medix-sidebar-footer * {
   opacity:1 !important;
 }
-#app-sidebar .medsys-sidebar-footer button[title="Keluar"] {
+#app-sidebar .medix-sidebar-footer button[title="Keluar"] {
   min-height:42px !important;
   width:100% !important;
   background:#fff1f2 !important;
@@ -930,12 +930,12 @@ body.dark-mode #theme-icon.fa-moon { color:#e2e8f0 !important; }
 /* ---------- Dark mode: structural surfaces ---------- */
 body.dark-mode #app-sidebar,
 body.dark-mode #app-sidebar > div:first-child,
-body.dark-mode #app-sidebar .medsys-sidebar-footer {
+body.dark-mode #app-sidebar .medix-sidebar-footer {
   background:#111827 !important;
   color:#f8fafc !important;
   border-color:#263449 !important;
 }
-body.dark-mode #app-sidebar .medsys-sidebar-footer {
+body.dark-mode #app-sidebar .medix-sidebar-footer {
   box-shadow:0 -8px 20px rgba(0,0,0,.18) !important;
 }
 body.dark-mode #app-sidebar .bg-slate-50,
@@ -1078,42 +1078,42 @@ body.dark-mode #em-content-rekapan tr:hover {
 }
 
 /* Dark bottom nav and drawer backdrop. */
-body.dark-mode #medsys-mobile-bottom-nav {
+body.dark-mode #medix-mobile-bottom-nav {
   background:rgba(17,24,39,.96) !important;
   border-color:#263449 !important;
 }
-body.dark-mode #medsys-mobile-bottom-nav button {
+body.dark-mode #medix-mobile-bottom-nav button {
   color:#94a3b8 !important;
 }
-body.dark-mode #medsys-mobile-bottom-nav button.active {
+body.dark-mode #medix-mobile-bottom-nav button.active {
   background:rgba(20,184,166,.16) !important;
   color:#5eead4 !important;
 }
-body.dark-mode #medsys-mobile-backdrop {
+body.dark-mode #medix-mobile-backdrop {
   background:rgba(2,6,23,.70) !important;
 }
 
 /* Dark account footer/logout. */
-body.dark-mode #app-sidebar .medsys-sidebar-footer button[title="Keluar"] {
+body.dark-mode #app-sidebar .medix-sidebar-footer button[title="Keluar"] {
   background:rgba(244,63,94,.12) !important;
   color:#fb7185 !important;
   border-color:rgba(251,113,133,.30) !important;
 }
-body.dark-mode #app-sidebar .medsys-sidebar-footer p {
+body.dark-mode #app-sidebar .medix-sidebar-footer p {
   color:#94a3b8 !important;
 }
 
 /* Dark custom dialogs. */
-body.dark-mode #medsys-confirm-dialog,
-body.dark-mode #medsys-input-dialog {
+body.dark-mode #medix-confirm-dialog,
+body.dark-mode #medix-input-dialog {
   background:rgba(2,6,23,.68) !important;
 }
-body.dark-mode .medsys-dialog-card {
+body.dark-mode .medix-dialog-card {
   background:#111827 !important;
   color:#f8fafc !important;
   border-color:#263449 !important;
 }
-body.dark-mode .medsys-dialog-message {
+body.dark-mode .medix-dialog-message {
   color:#cbd5e1 !important;
 }
 
@@ -1135,9 +1135,9 @@ body.dark-mode #main-content-area > header button {
 }
 </style>
 
-<style id="medsys-final-ui-stability">
+<style id="medix-final-ui-stability">
 /* ============================================================
-   MEDSYS FINAL UI STABILITY
+   MEDIX FINAL UI STABILITY
    Desktop / Tablet / Phone + Light / Dark
    ============================================================ */
 :root {
@@ -1184,7 +1184,7 @@ body { background:var(--mx-bg) !important; color:var(--mx-text) !important; over
   -webkit-overflow-scrolling:touch;
 }
 #app-sidebar > div:first-child > div:last-child,
-#app-sidebar .medsys-sidebar-footer {
+#app-sidebar .medix-sidebar-footer {
   flex:0 0 auto !important; position:relative !important; z-index:20 !important;
   background:#ffffff !important; border-top:1px solid #e2e8f0 !important;
   box-shadow:0 -8px 20px rgba(15,23,42,.06) !important;
@@ -1193,33 +1193,33 @@ body { background:var(--mx-bg) !important; color:var(--mx-text) !important; over
 #app-sidebar > div:first-child > div:first-child > div:first-child {
   min-height:72px !important; background:#ffffff !important;
 }
-#app-sidebar .medsys-sidebar-footer * { opacity:1 !important; }
-#app-sidebar .medsys-sidebar-footer button[title="Keluar"] {
+#app-sidebar .medix-sidebar-footer * { opacity:1 !important; }
+#app-sidebar .medix-sidebar-footer button[title="Keluar"] {
   width:100% !important; min-height:42px !important;
   background:#fff1f2 !important; color:#e11d48 !important;
   border:1px solid #fecdd3 !important; border-radius:12px !important;
 }
-#app-sidebar .medsys-sidebar-footer button[title="Keluar"]:hover { background:#ffe4e6 !important; }
+#app-sidebar .medix-sidebar-footer button[title="Keluar"]:hover { background:#ffe4e6 !important; }
 
 /* Drawer state is controlled by an explicit class, not Tailwind transform classes. */
-body.medsys-sidebar-collapsed #app-sidebar { transform:translateX(-105%) !important; }
-body.medsys-sidebar-collapsed #main-content-area { margin-left:0 !important; width:100% !important; }
-#medsys-mobile-backdrop {
+body.medix-sidebar-collapsed #app-sidebar { transform:translateX(-105%) !important; }
+body.medix-sidebar-collapsed #main-content-area { margin-left:0 !important; width:100% !important; }
+#medix-mobile-backdrop {
   position:fixed !important; inset:0 !important; display:block !important;
   background:rgba(15,23,42,.48) !important; opacity:0 !important; pointer-events:none !important;
   z-index:450 !important; border:0 !important; padding:0 !important;
   transition:opacity .2s ease !important;
 }
-#medsys-mobile-backdrop.show { opacity:1 !important; pointer-events:auto !important; }
-body.medsys-drawer-open { overflow:hidden !important; }
+#medix-mobile-backdrop.show { opacity:1 !important; pointer-events:auto !important; }
+body.medix-drawer-open { overflow:hidden !important; }
 
 /* Desktop */
 @media (min-width:1024px) {
   #app-sidebar { transform:translateX(0) !important; }
-  #medsys-mobile-backdrop { display:none !important; }
+  #medix-mobile-backdrop { display:none !important; }
   #main-content-area { margin-left:17rem !important; width:calc(100% - 17rem) !important; }
-  body.medsys-sidebar-collapsed #app-sidebar { transform:translateX(-105%) !important; }
-  body.medsys-sidebar-collapsed #main-content-area { margin-left:0 !important; width:100% !important; }
+  body.medix-sidebar-collapsed #app-sidebar { transform:translateX(-105%) !important; }
+  body.medix-sidebar-collapsed #main-content-area { margin-left:0 !important; width:100% !important; }
 }
 
 /* Tablet + phone: true overlay drawer. */
@@ -1229,7 +1229,7 @@ body.medsys-drawer-open { overflow:hidden !important; }
     transform:translateX(-105%) !important;
     box-shadow:18px 0 44px rgba(15,23,42,.24) !important;
   }
-  #app-sidebar.medsys-sidebar-open { transform:translateX(0) !important; }
+  #app-sidebar.medix-sidebar-open { transform:translateX(0) !important; }
   #main-content-area { margin-left:0 !important; width:100% !important; }
   #main-content-area > header { position:sticky !important; top:0 !important; z-index:100 !important; }
   #main-content-area > main { padding-left:1rem !important; padding-right:1rem !important; }
@@ -1238,7 +1238,7 @@ body.medsys-drawer-open { overflow:hidden !important; }
   #main-content-area > main { padding-bottom:7rem !important; }
   #main-content-area > header { min-height:60px !important; padding:.65rem .8rem !important; }
   #app-sidebar { width:min(19rem,88vw) !important; }
-  #medsys-mobile-bottom-nav { z-index:440 !important; }
+  #medix-mobile-bottom-nav { z-index:440 !important; }
 }
 
 /* Single scroll surface; inner data tables can scroll horizontally. */
@@ -1278,17 +1278,17 @@ body.dark-mode #app-sidebar,
 body.dark-mode #app-sidebar > div:first-child,
 body.dark-mode #app-sidebar > div:first-child > div:first-child,
 body.dark-mode #app-sidebar > div:first-child > div:last-child,
-body.dark-mode #app-sidebar .medsys-sidebar-footer { background:#111827 !important; color:#f8fafc !important; border-color:#263449 !important; }
+body.dark-mode #app-sidebar .medix-sidebar-footer { background:#111827 !important; color:#f8fafc !important; border-color:#263449 !important; }
 body.dark-mode #app-sidebar > div:first-child > div:first-child > div:first-child { background:#111827 !important; border-color:#263449 !important; }
 body.dark-mode #app-sidebar .bg-slate-50,
 body.dark-mode #app-sidebar .bg-slate-100 { background:#172033 !important; color:#e2e8f0 !important; border-color:#263449 !important; }
 body.dark-mode #app-sidebar .sidebar-item { color:#cbd5e1 !important; }
 body.dark-mode #app-sidebar .sidebar-item:hover { background:#172033 !important; color:#5eead4 !important; }
 body.dark-mode #app-sidebar .sidebar-item.active { background:rgba(20,184,166,.14) !important; color:#5eead4 !important; border-left-color:#2dd4bf !important; }
-body.dark-mode #app-sidebar .medsys-sidebar-footer button[title="Keluar"] {
+body.dark-mode #app-sidebar .medix-sidebar-footer button[title="Keluar"] {
   background:rgba(244,63,94,.12) !important; color:#fb7185 !important; border-color:rgba(251,113,133,.30) !important;
 }
-body.dark-mode #app-sidebar .medsys-sidebar-footer p { color:#94a3b8 !important; }
+body.dark-mode #app-sidebar .medix-sidebar-footer p { color:#94a3b8 !important; }
 body.dark-mode .glass-panel { background:#111827 !important; border-color:#263449 !important; color:#f8fafc !important; }
 body.dark-mode table th { background:#172033 !important; color:#f8fafc !important; border-color:#334155 !important; }
 body.dark-mode table td { background:#111827 !important; color:#cbd5e1 !important; border-color:#263449 !important; }
@@ -1303,9 +1303,9 @@ body.dark-mode .border-slate-100, body.dark-mode .border-slate-200, body.dark-mo
 body.dark-mode .text-slate-900, body.dark-mode .text-slate-800, body.dark-mode .text-slate-700 { color:#f1f5f9 !important; }
 body.dark-mode .text-slate-600 { color:#cbd5e1 !important; }
 body.dark-mode .text-slate-500, body.dark-mode .text-slate-400 { color:#94a3b8 !important; }
-body.dark-mode #medsys-mobile-bottom-nav { background:#111827 !important; border-color:#263449 !important; box-shadow:0 14px 35px rgba(0,0,0,.32) !important; }
-body.dark-mode #medsys-mobile-bottom-nav button { color:#94a3b8 !important; }
-body.dark-mode #medsys-mobile-bottom-nav button.active { background:rgba(20,184,166,.16) !important; color:#5eead4 !important; }
+body.dark-mode #medix-mobile-bottom-nav { background:#111827 !important; border-color:#263449 !important; box-shadow:0 14px 35px rgba(0,0,0,.32) !important; }
+body.dark-mode #medix-mobile-bottom-nav button { color:#94a3b8 !important; }
+body.dark-mode #medix-mobile-bottom-nav button.active { background:rgba(20,184,166,.16) !important; color:#5eead4 !important; }
 body.dark-mode #modal-alat > form, body.dark-mode #modal-kalibrasi > form {
   background:#111827 !important; color:#f8fafc !important; border-color:#263449 !important;
 }
@@ -1353,15 +1353,15 @@ body.dark-mode #theme-icon.fa-moon { color:#e2e8f0 !important; }
 
 @media print {
   html, body { overflow:visible !important; height:auto !important; }
-  #app-sidebar, #medsys-mobile-bottom-nav, #medsys-mobile-backdrop { display:none !important; }
+  #app-sidebar, #medix-mobile-bottom-nav, #medix-mobile-backdrop { display:none !important; }
   #main-content-area { margin:0 !important; width:100% !important; height:auto !important; overflow:visible !important; }
 }
 </style>
 
 
-<style id="medsys-stable4-kartu-dark-fix">
+<style id="medix-stable4-kartu-dark-fix">
 /* ==========================================================
-   MEDSYS STABLE 4 — REKAM JEJAK PEMELIHARAAN ASET
+   MEDIX STABLE 4 — REKAM JEJAK PEMELIHARAAN ASET
    Theme-safe styling for the full-screen maintenance log.
    ========================================================== */
 #modal-kartu > div {
@@ -1558,8 +1558,8 @@ body.dark-mode #modal-kartu .kartu-body .bg-white {
     }
 }
 </style>
-<style id="medsys-stable5-enhancements">
-/* MEDSYS STABLE 5 — Dark surfaces + Excel-like table filters */
+<style id="medix-stable5-enhancements">
+/* MEDIX STABLE 5 — Dark surfaces + Excel-like table filters */
 body.dark-mode .bg-blue-50, body.dark-mode .bg-indigo-50, body.dark-mode .bg-cyan-50,
 body.dark-mode .bg-sky-50, body.dark-mode .bg-violet-50, body.dark-mode .bg-purple-50,
 body.dark-mode .bg-emerald-50, body.dark-mode .bg-green-50, body.dark-mode .bg-teal-50,
@@ -1594,16 +1594,16 @@ body.dark-mode .border-rose-100, body.dark-mode .border-red-100, body.dark-mode 
 body.dark-mode .border-amber-100, body.dark-mode .border-yellow-100 {
   border-color:rgba(148,163,184,.28) !important;
 }
-body.dark-mode .medsys-period-badge {
+body.dark-mode .medix-period-badge {
   background:#1e293b !important;
   color:#e2e8f0 !important;
   border:1px solid rgba(148,163,184,.28) !important;
   box-shadow:none !important;
 }
-body.dark-mode .medsys-period-badge.period-4 { color:#fb7185 !important; border-color:rgba(251,113,133,.35) !important; background:rgba(244,63,94,.12) !important; }
-body.dark-mode .medsys-period-badge.period-6 { color:#fdba74 !important; border-color:rgba(251,146,60,.35) !important; background:rgba(234,88,12,.12) !important; }
-body.dark-mode .medsys-period-badge.period-12 { color:#fcd34d !important; border-color:rgba(245,158,11,.35) !important; background:rgba(245,158,11,.12) !important; }
-body.dark-mode .medsys-period-badge.period-inspeksi { color:#6ee7b7 !important; border-color:rgba(16,185,129,.35) !important; background:rgba(16,185,129,.12) !important; }
+body.dark-mode .medix-period-badge.period-4 { color:#fb7185 !important; border-color:rgba(251,113,133,.35) !important; background:rgba(244,63,94,.12) !important; }
+body.dark-mode .medix-period-badge.period-6 { color:#fdba74 !important; border-color:rgba(251,146,60,.35) !important; background:rgba(234,88,12,.12) !important; }
+body.dark-mode .medix-period-badge.period-12 { color:#fcd34d !important; border-color:rgba(245,158,11,.35) !important; background:rgba(245,158,11,.12) !important; }
+body.dark-mode .medix-period-badge.period-inspeksi { color:#6ee7b7 !important; border-color:rgba(16,185,129,.35) !important; background:rgba(16,185,129,.12) !important; }
 
 /* Dashboard Equipment mini cards */
 .dashboard-em-mini { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; min-height:82px; padding:.75rem; border:1px solid #e2e8f0; border-radius:14px; background:rgba(248,250,252,.72); text-align:left; transition:.18s ease; }
@@ -1616,66 +1616,66 @@ body.dark-mode .dashboard-em-mini-label { color:#94a3b8; }
 body.dark-mode .dashboard-em-mini strong { color:#5eead4; }
 
 /* Excel-like table filter controls */
-.medsys-filterable-table { position:relative; }
-.medsys-filter-th { position:relative !important; padding-right:2.35rem !important; }
-.medsys-filter-btn {
+.medix-filterable-table { position:relative; }
+.medix-filter-th { position:relative !important; padding-right:2.35rem !important; }
+.medix-filter-btn {
   position:absolute; right:.35rem; top:50%; transform:translateY(-50%);
   width:1.65rem; height:1.65rem; display:inline-flex; align-items:center; justify-content:center;
   border:1px solid transparent; border-radius:.45rem; background:transparent; color:inherit;
   cursor:pointer; opacity:.72; transition:.15s ease; z-index:2;
 }
-.medsys-filter-btn:hover, .medsys-filter-btn.active { background:rgba(20,184,166,.13); border-color:rgba(20,184,166,.28); color:#0f766e; opacity:1; }
-body.dark-mode .medsys-filter-btn:hover, body.dark-mode .medsys-filter-btn.active { background:rgba(45,212,191,.14); border-color:rgba(45,212,191,.3); color:#5eead4; }
-.medsys-filter-btn.has-filter { color:#0f766e; opacity:1; }
-body.dark-mode .medsys-filter-btn.has-filter { color:#5eead4; }
-.medsys-filter-popup {
+.medix-filter-btn:hover, .medix-filter-btn.active { background:rgba(20,184,166,.13); border-color:rgba(20,184,166,.28); color:#0f766e; opacity:1; }
+body.dark-mode .medix-filter-btn:hover, body.dark-mode .medix-filter-btn.active { background:rgba(45,212,191,.14); border-color:rgba(45,212,191,.3); color:#5eead4; }
+.medix-filter-btn.has-filter { color:#0f766e; opacity:1; }
+body.dark-mode .medix-filter-btn.has-filter { color:#5eead4; }
+.medix-filter-popup {
   position:fixed; z-index:99999; width:min(300px,calc(100vw - 20px)); max-height:min(440px,calc(100vh - 20px));
   overflow:hidden; background:#fff; color:#0f172a; border:1px solid #dbe5ec; border-radius:14px;
   box-shadow:0 18px 50px rgba(15,23,42,.22); font-size:12px;
 }
-body.dark-mode .medsys-filter-popup { background:#111827; color:#f8fafc; border-color:#334155; box-shadow:0 22px 60px rgba(0,0,0,.48); }
-.medsys-filter-head { padding:10px 11px; border-bottom:1px solid #e2e8f0; }
-body.dark-mode .medsys-filter-head { border-color:#263449; }
-.medsys-filter-title { font-weight:800; display:flex; justify-content:space-between; gap:8px; align-items:center; margin-bottom:8px; }
-.medsys-filter-search { width:100%; box-sizing:border-box; padding:8px 9px; border:1px solid #cbd5e1; border-radius:9px; outline:none; background:#fff; color:#0f172a; }
-body.dark-mode .medsys-filter-search { background:#0b1220; color:#f8fafc; border-color:#334155; }
-.medsys-filter-actions { display:flex; gap:6px; padding:8px 11px; border-bottom:1px solid #e2e8f0; flex-wrap:wrap; }
-body.dark-mode .medsys-filter-actions { border-color:#263449; }
-.medsys-filter-action { border:1px solid #cbd5e1; background:#f8fafc; color:#334155; padding:6px 8px; border-radius:8px; cursor:pointer; }
-body.dark-mode .medsys-filter-action { background:#172033; color:#cbd5e1; border-color:#334155; }
-.medsys-filter-values { overflow:auto; max-height:270px; padding:7px 9px; }
-.medsys-filter-value { display:flex; align-items:center; gap:8px; padding:6px 5px; border-radius:7px; cursor:pointer; }
-.medsys-filter-value:hover { background:#f1f5f9; }
-body.dark-mode .medsys-filter-value:hover { background:#172033; }
-.medsys-filter-value input { accent-color:#0f766e; }
-.medsys-filter-empty { padding:14px 8px; color:#64748b; text-align:center; }
-.medsys-filter-footer { padding:8px 11px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; gap:8px; align-items:center; }
-body.dark-mode .medsys-filter-footer { border-color:#263449; }
-.medsys-filter-clear { border:0; background:transparent; color:#dc2626; cursor:pointer; font-weight:700; }
-.medsys-filter-close { border:0; background:#2563eb; color:#fff; padding:7px 12px; border-radius:8px; cursor:pointer; font-weight:700; }
-.medsys-mobile-filter-bar { display:none; }
-.medsys-mobile-filter-btn {
+body.dark-mode .medix-filter-popup { background:#111827; color:#f8fafc; border-color:#334155; box-shadow:0 22px 60px rgba(0,0,0,.48); }
+.medix-filter-head { padding:10px 11px; border-bottom:1px solid #e2e8f0; }
+body.dark-mode .medix-filter-head { border-color:#263449; }
+.medix-filter-title { font-weight:800; display:flex; justify-content:space-between; gap:8px; align-items:center; margin-bottom:8px; }
+.medix-filter-search { width:100%; box-sizing:border-box; padding:8px 9px; border:1px solid #cbd5e1; border-radius:9px; outline:none; background:#fff; color:#0f172a; }
+body.dark-mode .medix-filter-search { background:#0b1220; color:#f8fafc; border-color:#334155; }
+.medix-filter-actions { display:flex; gap:6px; padding:8px 11px; border-bottom:1px solid #e2e8f0; flex-wrap:wrap; }
+body.dark-mode .medix-filter-actions { border-color:#263449; }
+.medix-filter-action { border:1px solid #cbd5e1; background:#f8fafc; color:#334155; padding:6px 8px; border-radius:8px; cursor:pointer; }
+body.dark-mode .medix-filter-action { background:#172033; color:#cbd5e1; border-color:#334155; }
+.medix-filter-values { overflow:auto; max-height:270px; padding:7px 9px; }
+.medix-filter-value { display:flex; align-items:center; gap:8px; padding:6px 5px; border-radius:7px; cursor:pointer; }
+.medix-filter-value:hover { background:#f1f5f9; }
+body.dark-mode .medix-filter-value:hover { background:#172033; }
+.medix-filter-value input { accent-color:#0f766e; }
+.medix-filter-empty { padding:14px 8px; color:#64748b; text-align:center; }
+.medix-filter-footer { padding:8px 11px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; gap:8px; align-items:center; }
+body.dark-mode .medix-filter-footer { border-color:#263449; }
+.medix-filter-clear { border:0; background:transparent; color:#dc2626; cursor:pointer; font-weight:700; }
+.medix-filter-close { border:0; background:#2563eb; color:#fff; padding:7px 12px; border-radius:8px; cursor:pointer; font-weight:700; }
+.medix-mobile-filter-bar { display:none; }
+.medix-mobile-filter-btn {
   border:1px solid #dbe5ec; background:#fff; color:#334155; border-radius:10px; padding:7px 10px; font-size:11px; font-weight:800; cursor:pointer;
 }
-body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; border-color:#334155; }
-.medsys-mobile-filter-sheet { position:fixed; inset:0; z-index:100001; display:flex; align-items:flex-end; justify-content:center; }
-.medsys-mobile-filter-backdrop { position:absolute; inset:0; background:rgba(15,23,42,.52); backdrop-filter:blur(5px); }
-.medsys-mobile-filter-panel { position:relative; width:min(560px,100%); max-height:82dvh; background:#fff; color:#0f172a; border:1px solid #dbe5ec; border-bottom:0; border-radius:22px 22px 0 0; box-shadow:0 -18px 55px rgba(15,23,42,.22); animation:medsysFilterSheetIn .18s ease-out; overflow:hidden; }
-.medsys-mobile-filter-handle { width:42px; height:4px; border-radius:999px; background:#cbd5e1; margin:9px auto 0; }
-.medsys-mobile-filter-close { width:34px; height:34px; border:0; border-radius:10px; background:#f1f5f9; color:#475569; }
-.medsys-mobile-filter-col { min-height:48px; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 11px; border:1px solid #e2e8f0; border-radius:12px; background:#f8fafc; color:#334155; font-size:10px; font-weight:800; text-align:left; }
-.medsys-mobile-filter-col:hover { border-color:#5eead4; background:#f0fdfa; color:#0f766e; }
-.medsys-mobile-filter-reset { width:100%; min-height:42px; border:1px solid #fecdd3; border-radius:11px; background:#fff1f2; color:#be123c; font-size:10px; font-weight:900; }
-body.dark-mode .medsys-mobile-filter-panel { background:#111827; color:#f8fafc; border-color:#334155; }
-body.dark-mode .medsys-mobile-filter-close { background:#1e293b; color:#e2e8f0; }
-body.dark-mode .medsys-mobile-filter-col { background:#172033; color:#e2e8f0; border-color:#334155; }
-body.dark-mode .medsys-mobile-filter-col:hover { background:#0f2b2a; border-color:#2dd4bf; color:#5eead4; }
-@keyframes medsysFilterSheetIn { from { transform:translateY(20px); opacity:.65; } to { transform:translateY(0); opacity:1; } }
-body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; border-color:#334155; }
+body.dark-mode .medix-mobile-filter-btn { background:#172033; color:#e2e8f0; border-color:#334155; }
+.medix-mobile-filter-sheet { position:fixed; inset:0; z-index:100001; display:flex; align-items:flex-end; justify-content:center; }
+.medix-mobile-filter-backdrop { position:absolute; inset:0; background:rgba(15,23,42,.52); backdrop-filter:blur(5px); }
+.medix-mobile-filter-panel { position:relative; width:min(560px,100%); max-height:82dvh; background:#fff; color:#0f172a; border:1px solid #dbe5ec; border-bottom:0; border-radius:22px 22px 0 0; box-shadow:0 -18px 55px rgba(15,23,42,.22); animation:medixFilterSheetIn .18s ease-out; overflow:hidden; }
+.medix-mobile-filter-handle { width:42px; height:4px; border-radius:999px; background:#cbd5e1; margin:9px auto 0; }
+.medix-mobile-filter-close { width:34px; height:34px; border:0; border-radius:10px; background:#f1f5f9; color:#475569; }
+.medix-mobile-filter-col { min-height:48px; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 11px; border:1px solid #e2e8f0; border-radius:12px; background:#f8fafc; color:#334155; font-size:10px; font-weight:800; text-align:left; }
+.medix-mobile-filter-col:hover { border-color:#5eead4; background:#f0fdfa; color:#0f766e; }
+.medix-mobile-filter-reset { width:100%; min-height:42px; border:1px solid #fecdd3; border-radius:11px; background:#fff1f2; color:#be123c; font-size:10px; font-weight:900; }
+body.dark-mode .medix-mobile-filter-panel { background:#111827; color:#f8fafc; border-color:#334155; }
+body.dark-mode .medix-mobile-filter-close { background:#1e293b; color:#e2e8f0; }
+body.dark-mode .medix-mobile-filter-col { background:#172033; color:#e2e8f0; border-color:#334155; }
+body.dark-mode .medix-mobile-filter-col:hover { background:#0f2b2a; border-color:#2dd4bf; color:#5eead4; }
+@keyframes medixFilterSheetIn { from { transform:translateY(20px); opacity:.65; } to { transform:translateY(0); opacity:1; } }
+body.dark-mode .medix-mobile-filter-btn { background:#172033; color:#e2e8f0; border-color:#334155; }
 @media (max-width:767px) {
-  .medsys-mobile-filter-bar { display:flex; justify-content:flex-end; padding:0 0 8px; }
-  .medsys-filter-th { padding-right:.6rem !important; }
-  .medsys-filter-btn { display:none; }
+  .medix-mobile-filter-bar { display:flex; justify-content:flex-end; padding:0 0 8px; }
+  .medix-filter-th { padding-right:.6rem !important; }
+  .medix-filter-btn { display:none; }
 }
 </style>
 </head>
@@ -1685,28 +1685,28 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
     <!-- KUSTOM TOAST NOTIFICATION CONTAINER -->
     <div id="toast-container" class="fixed top-5 right-5 z-[999999] space-y-2 pointer-events-none"></div>
 
-    <!-- MEDSYS CONFIRM DIALOG -->
-    <div id="medsys-confirm-dialog" class="hidden" role="dialog" aria-modal="true" aria-labelledby="medsys-confirm-title" aria-describedby="medsys-confirm-message">
-        <div class="medsys-dialog-card" role="document">
-            <div class="medsys-dialog-head">
-                <div id="medsys-confirm-icon" class="medsys-dialog-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-                <div><p class="text-[9px] uppercase tracking-[.16em] text-teal-600 font-black mb-0.5">MEDSYS • Konfirmasi</p><h3 id="medsys-confirm-title" class="medsys-dialog-title">Konfirmasi Tindakan</h3></div>
+    <!-- MEDIX CONFIRM DIALOG -->
+    <div id="medix-confirm-dialog" class="hidden" role="dialog" aria-modal="true" aria-labelledby="medix-confirm-title" aria-describedby="medix-confirm-message">
+        <div class="medix-dialog-card" role="document">
+            <div class="medix-dialog-head">
+                <div id="medix-confirm-icon" class="medix-dialog-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div><p class="text-[9px] uppercase tracking-[.16em] text-teal-600 font-black mb-0.5">MEDIX • Konfirmasi</p><h3 id="medix-confirm-title" class="medix-dialog-title">Konfirmasi Tindakan</h3></div>
             </div>
-            <p id="medsys-confirm-message" class="medsys-dialog-message"></p>
-            <div class="medsys-dialog-actions"><button type="button" id="medsys-confirm-cancel" class="medsys-dialog-btn medsys-dialog-cancel">Batal</button><button type="button" id="medsys-confirm-ok" class="medsys-dialog-btn medsys-dialog-ok">Ya, Lanjutkan</button></div>
+            <p id="medix-confirm-message" class="medix-dialog-message"></p>
+            <div class="medix-dialog-actions"><button type="button" id="medix-confirm-cancel" class="medix-dialog-btn medix-dialog-cancel">Batal</button><button type="button" id="medix-confirm-ok" class="medix-dialog-btn medix-dialog-ok">Ya, Lanjutkan</button></div>
         </div>
     </div>
 
-    <!-- MEDSYS INPUT DIALOG - input bergaya aplikasi -->
-    <div id="medsys-input-dialog" class="hidden" role="dialog" aria-modal="true" aria-labelledby="medsys-input-title">
-        <div class="medsys-dialog-card" role="document">
-            <div class="medsys-dialog-head">
-                <div id="medsys-input-icon" class="medsys-dialog-icon"><i class="fa-solid fa-pen"></i></div>
-                <div><p class="text-[9px] uppercase tracking-[.16em] text-teal-600 font-black mb-0.5">MEDSYS • Input</p><h3 id="medsys-input-title" class="medsys-dialog-title">Masukkan Data</h3></div>
+    <!-- MEDIX INPUT DIALOG - input bergaya aplikasi -->
+    <div id="medix-input-dialog" class="hidden" role="dialog" aria-modal="true" aria-labelledby="medix-input-title">
+        <div class="medix-dialog-card" role="document">
+            <div class="medix-dialog-head">
+                <div id="medix-input-icon" class="medix-dialog-icon"><i class="fa-solid fa-pen"></i></div>
+                <div><p class="text-[9px] uppercase tracking-[.16em] text-teal-600 font-black mb-0.5">MEDIX • Input</p><h3 id="medix-input-title" class="medix-dialog-title">Masukkan Data</h3></div>
             </div>
-            <p id="medsys-input-message" class="medsys-dialog-message"></p>
-            <input id="medsys-input-field" type="text" autocomplete="off" class="w-full border border-slate-300 rounded-xl px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-cyan-200 focus:border-cyan-400" />
-            <div class="medsys-dialog-actions"><button type="button" id="medsys-input-cancel" class="medsys-dialog-btn medsys-dialog-cancel">Batal</button><button type="button" id="medsys-input-ok" class="medsys-dialog-btn medsys-dialog-ok">Simpan</button></div>
+            <p id="medix-input-message" class="medix-dialog-message"></p>
+            <input id="medix-input-field" type="text" autocomplete="off" class="w-full border border-slate-300 rounded-xl px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-cyan-200 focus:border-cyan-400" />
+            <div class="medix-dialog-actions"><button type="button" id="medix-input-cancel" class="medix-dialog-btn medix-dialog-cancel">Batal</button><button type="button" id="medix-input-ok" class="medix-dialog-btn medix-dialog-ok">Simpan</button></div>
         </div>
     </div>
 
@@ -1720,8 +1720,8 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
             </div>
             
             <div>
-                <h2 class="text-xl font-black tracking-wide">MEDSYS</h2>
-                <p id="gate-subtitle" class="text-[10px] uppercase font-bold text-slate-500 tracking-wider mt-1">MEDICAL EQUIPMENT MANAGEMENT SYSTEM</p>
+                <h2 class="text-xl font-black tracking-wide">MEDIX</h2>
+                <p id="gate-subtitle" class="text-[10px] uppercase font-bold text-slate-500 tracking-wider mt-1">MEDICAL INVENTORY & MAINTENANCE EXCELLENCE</p>
             </div>
     
             <div id="box-pilih-role" class="space-y-2 pt-2 relative z-20">
@@ -1770,12 +1770,12 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
         <div class="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_8px_rgba(16,185,129,0.8)]" id="status-dot"></div>
     </div>
 
-    <!-- MEDSYS RESPONSIVE DRAWER BACKDROP -->
-    <button id="medsys-mobile-backdrop" type="button" aria-label="Tutup menu" onclick="toggleSidebarMenu(false)"></button>
+    <!-- MEDIX RESPONSIVE DRAWER BACKDROP -->
+    <button id="medix-mobile-backdrop" type="button" aria-label="Tutup menu" onclick="toggleSidebarMenu(false)"></button>
 
     <div class="flex h-screen w-full relative bg-transparent">
                 
-        <!-- SIDEBAR MENU UTAMA MEDSYS -->
+        <!-- SIDEBAR MENU UTAMA MEDIX -->
         <div id="app-sidebar" class="fixed inset-y-0 left-0 w-64 bg-white text-slate-800 flex flex-col justify-between no-print z-50 shadow-2xl border-r border-slate-200 transform -translate-x-full transition-transform duration-300 ease-in-out no-scrollbar">
             <div class="flex flex-col h-full justify-between overflow-y-auto no-scrollbar">
                 <div>
@@ -1784,7 +1784,7 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
                             <img src="logo.png" onerror="this.style.display='none'; document.getElementById('fallback-icon').classList.remove('hidden')" class="w-full h-full object-cover" alt="Logo">
                             <i id="fallback-icon" class="fa-solid fa-heart-pulse text-xl text-cyan-600 hidden"></i>
                         </div>
-                        <span class="text-xl font-black tracking-wider bg-gradient-to-r from-cyan-600 via-blue-600 to-indigo-600 bg-clip-text text-transparent">MEDSYS</span>
+                        <span class="text-xl font-black tracking-wider bg-gradient-to-r from-cyan-600 via-blue-600 to-indigo-600 bg-clip-text text-transparent">MEDIX</span>
                     </div>
 
                     <div class="px-4 py-2 mt-2">
@@ -1822,20 +1822,20 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
                         </div>
                     </nav>
                 </div>
-                <div class="medsys-sidebar-footer p-3 border-t border-slate-200 bg-white/95 backdrop-blur-xl shadow-[0_-10px_25px_rgba(15,23,42,.08)]">
+                <div class="medix-sidebar-footer p-3 border-t border-slate-200 bg-white/95 backdrop-blur-xl shadow-[0_-10px_25px_rgba(15,23,42,.08)]">
                     <div class="flex items-center gap-2.5 mb-2.5 px-1">
                         <div class="w-8 h-8 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-500 shrink-0">
                             <i class="fa-solid fa-user text-xs"></i>
                         </div>
                         <div class="min-w-0 flex-1">
                             <p id="sidebar-footer-name" class="text-[11px] font-bold text-slate-700 truncate">-</p>
-                            <p id="sidebar-footer-role" class="text-[9px] font-semibold uppercase tracking-wider text-slate-400 truncate">Akun MEDSYS</p>
+                            <p id="sidebar-footer-role" class="text-[9px] font-semibold uppercase tracking-wider text-slate-400 truncate">Akun MEDIX</p>
                         </div>
                     </div>
                     <button onclick="logoutFirebase()" class="w-full min-h-[42px] px-3 rounded-xl border border-rose-200 bg-rose-50 hover:bg-rose-100 active:bg-rose-200 text-rose-600 hover:text-rose-700 transition flex items-center justify-center gap-2 text-xs font-bold focus:outline-none focus:ring-2 focus:ring-rose-200" title="Keluar" aria-label="Keluar dari akun">
                         <i class="fa-solid fa-right-from-bracket"></i><span>Keluar dari Akun</span>
                     </button>
-                    <p class="text-[8px] text-slate-400 text-center mt-2 font-medium tracking-wide">© 2026 MEDSYS RSUD PONDOKGEDE</p>
+                    <p class="text-[8px] text-slate-400 text-center mt-2 font-medium tracking-wide">© 2026 MEDIX RSUD PONDOKGEDE</p>
                 </div>
             </div>
         </div>
@@ -1849,8 +1849,8 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
                         <i class="fa-solid fa-bars text-xl"></i>
                     </button>
                     <div onclick="switchTab('dashboard')" class="flex flex-col cursor-pointer group">
-                        <h1 class="text-3xl font-black tracking-tight bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent select-none group-hover:from-cyan-600 group-hover:to-blue-600 transition duration-300">MEDSYS</h1>
-                        <span class="text-[10px] font-bold text-slate-500 tracking-widest uppercase mt-0.5 block pl-0.5">MEDICAL EQUIPMENT MANAGEMENT SYSTEM</span>
+                        <h1 class="text-3xl font-black tracking-tight bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent select-none group-hover:from-cyan-600 group-hover:to-blue-600 transition duration-300">MEDIX</h1>
+                        <span class="text-[10px] font-bold text-slate-500 tracking-widest uppercase mt-0.5 block pl-0.5">MEDICAL INVENTORY & MAINTENANCE EXCELLENCE</span>
                     </div>
                 </div>
                 
@@ -2705,9 +2705,9 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
     <script>
         const firebaseConfig = {
             apiKey: "AIzaSyC9TDnm98rLYGmrbF51OjQp4u4I0zOxu18",
-            authDomain: "medsys-rsudpg.firebaseapp.com",
-            projectId: "medsys-rsudpg",
-            storageBucket: "medsys-rsudpg.firebasestorage.app",
+            authDomain: "medix-rsudpg.firebaseapp.com",
+            projectId: "medix-rsudpg",
+            storageBucket: "medix-rsudpg.firebasestorage.app",
             messagingSenderId: "180949383110",
             appId: "1:180949383110:web:cdda6afad7c54c555e24c7",
             measurementId: "G-MZ45688DDB"
@@ -2740,7 +2740,7 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
         async function loadFirebaseUserProfile(firebaseUser) {
             if (!firebaseUser) return null;
             try {
-                // Struktur akun MEDSYS sekarang konsisten: users/{Firebase Auth UID}.
+                // Struktur akun MEDIX sekarang konsisten: users/{Firebase Auth UID}.
                 // Tidak lagi melakukan query fallback email/username sehingga login
                 // cukup satu pembacaan profil Firestore.
                 const snap = await db.collection('users').doc(firebaseUser.uid).get();
@@ -2849,7 +2849,7 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
         }
 
         function renderBottomNavigation(activeTab) {
-            const nav = document.getElementById('medsys-mobile-bottom-nav');
+            const nav = document.getElementById('medix-mobile-bottom-nav');
             if (!nav) return;
             const checks = {
                 dashboard: izinMenu('dashboard','read'),
@@ -3104,20 +3104,20 @@ body.dark-mode .medsys-mobile-filter-btn { background:#172033; color:#e2e8f0; bo
             const run = () => {
                 const tableId = 'table-equipment-em';
                 if (!document.getElementById(tableId)) return;
-                if (window.medsysClearTableFilters) window.medsysClearTableFilters(tableId);
+                if (window.medixClearTableFilters) window.medixClearTableFilters(tableId);
 
-                if (filterStatEquipmentEM === '4' && window.medsysSetTableFilter) {
-                    window.medsysSetTableFilter(tableId, 8, ['Setiap 4 Bulan']);
-                } else if (filterStatEquipmentEM === '6' && window.medsysSetTableFilter) {
-                    window.medsysSetTableFilter(tableId, 8, ['Setiap 6 Bulan']);
-                } else if (filterStatEquipmentEM === '12' && window.medsysSetTableFilter) {
-                    window.medsysSetTableFilter(tableId, 8, ['Satu Kali Per Tahun']);
-                } else if (filterStatEquipmentEM === 'inspeksi' && window.medsysSetTableFilter) {
-                    window.medsysSetTableFilter(tableId, 8, ['Inspeksi Sesuai Kebutuhan']);
-                } else if (filterStatEquipmentEM === 'populasi' && window.medsysSortTableColumn) {
-                    window.medsysSortTableColumn(tableId, 1, true);
-                } else if (window.medsysSortTableColumn) {
-                    window.medsysSortTableColumn(tableId, 0, false);
+                if (filterStatEquipmentEM === '4' && window.medixSetTableFilter) {
+                    window.medixSetTableFilter(tableId, 8, ['Setiap 4 Bulan']);
+                } else if (filterStatEquipmentEM === '6' && window.medixSetTableFilter) {
+                    window.medixSetTableFilter(tableId, 8, ['Setiap 6 Bulan']);
+                } else if (filterStatEquipmentEM === '12' && window.medixSetTableFilter) {
+                    window.medixSetTableFilter(tableId, 8, ['Satu Kali Per Tahun']);
+                } else if (filterStatEquipmentEM === 'inspeksi' && window.medixSetTableFilter) {
+                    window.medixSetTableFilter(tableId, 8, ['Inspeksi Sesuai Kebutuhan']);
+                } else if (filterStatEquipmentEM === 'populasi' && window.medixSortTableColumn) {
+                    window.medixSortTableColumn(tableId, 1, true);
+                } else if (window.medixSortTableColumn) {
+                    window.medixSortTableColumn(tableId, 0, false);
                 }
                 const target = document.getElementById('em-content-database');
                 target?.scrollIntoView({behavior:'smooth', block:'start'});
@@ -3630,7 +3630,7 @@ function updateBadgeEquipmentSync(text, mode = 'ready') {
                         <td class="p-3 text-center font-bold text-slate-700">${item.emPerawatan ?? '-'}</td>
                         <td class="p-3 text-center font-bold text-slate-700">${item.emInsiden ?? '-'}</td>
                         <td class="p-3 text-center font-black text-blue-600 text-sm">${item.nilaiEM ?? '-'}</td>
-                        <td class="p-3"><span class="px-2.5 py-1 rounded-full text-[10px] font-bold medsys-period-badge ${kelasBadgePeriodeEM(item.rekomendasiPeriode)} ${item.rekomendasiPeriode === 'Setiap 4 Bulan' ? 'period-4' : item.rekomendasiPeriode === 'Setiap 6 Bulan' ? 'period-6' : item.rekomendasiPeriode === 'Satu Kali Per Tahun' ? 'period-12' : 'period-inspeksi'}">${escapeHtmlEquipment(item.rekomendasiPeriode || '-')}</span></td>
+                        <td class="p-3"><span class="px-2.5 py-1 rounded-full text-[10px] font-bold medix-period-badge ${kelasBadgePeriodeEM(item.rekomendasiPeriode)} ${item.rekomendasiPeriode === 'Setiap 4 Bulan' ? 'period-4' : item.rekomendasiPeriode === 'Setiap 6 Bulan' ? 'period-6' : item.rekomendasiPeriode === 'Satu Kali Per Tahun' ? 'period-12' : 'period-inspeksi'}">${escapeHtmlEquipment(item.rekomendasiPeriode || '-')}</span></td>
                         <td class="p-3"><div class="font-semibold text-slate-800">${escapeHtmlEquipment(item.lokasi || '-')}</div><div class="text-[10px] text-slate-400">${escapeHtmlEquipment(item.teknisi || '-')}</div></td>
                     </tr>`).join('');
             } catch (error) {
@@ -3690,7 +3690,7 @@ const filtered = rows;
                         <td class="p-3" data-label="Tipe / Model">${escapeHtmlEquipment(tipe)}</td>
                         <td class="p-3 font-mono text-[10px]" data-label="SN">${escapeHtmlEquipment(sn)}</td>
                         <td class="p-3" data-label="Ruangan">${escapeHtmlEquipment(lokasi)}</td>
-                        <td class="p-3" data-label="Periode PM"><span class="px-2 py-1 rounded-full text-[9px] font-bold medsys-period-badge ${kelasBadgePeriodeEM(row.periode)} ${row.periode === 'Setiap 4 Bulan' ? 'period-4' : row.periode === 'Setiap 6 Bulan' ? 'period-6' : row.periode === 'Satu Kali Per Tahun' ? 'period-12' : 'period-inspeksi'}">${escapeHtmlEquipment(row.periode)}</span></td>
+                        <td class="p-3" data-label="Periode PM"><span class="px-2 py-1 rounded-full text-[9px] font-bold medix-period-badge ${kelasBadgePeriodeEM(row.periode)} ${row.periode === 'Setiap 4 Bulan' ? 'period-4' : row.periode === 'Setiap 6 Bulan' ? 'period-6' : row.periode === 'Satu Kali Per Tahun' ? 'period-12' : 'period-inspeksi'}">${escapeHtmlEquipment(row.periode)}</span></td>
                     </tr>
                 `;
             }).join('');
@@ -4098,35 +4098,35 @@ function showToast(message, type = 'success') {
 
 
 // ============================================================
-// MEDSYS CONFIRM DIALOG - SATU GAYA UNTUK SEMUA KONFIRMASI
+// MEDIX CONFIRM DIALOG - SATU GAYA UNTUK SEMUA KONFIRMASI
 // ============================================================
-let medsysConfirmResolver = null;
-let medsysConfirmKeyHandler = null;
+let medixConfirmResolver = null;
+let medixConfirmKeyHandler = null;
 
 function showConfirmDialog(message, options = {}) {
     return new Promise(resolve => {
-        const modal = document.getElementById('medsys-confirm-dialog');
-        const messageEl = document.getElementById('medsys-confirm-message');
-        const titleEl = document.getElementById('medsys-confirm-title');
-        const okBtn = document.getElementById('medsys-confirm-ok');
-        const cancelBtn = document.getElementById('medsys-confirm-cancel');
-        const iconEl = document.getElementById('medsys-confirm-icon');
+        const modal = document.getElementById('medix-confirm-dialog');
+        const messageEl = document.getElementById('medix-confirm-message');
+        const titleEl = document.getElementById('medix-confirm-title');
+        const okBtn = document.getElementById('medix-confirm-ok');
+        const cancelBtn = document.getElementById('medix-confirm-cancel');
+        const iconEl = document.getElementById('medix-confirm-icon');
         if (!modal || !messageEl || !titleEl || !okBtn || !cancelBtn) {
-            showToast('Komponen konfirmasi MEDSYS tidak tersedia.', 'error');
+            showToast('Komponen konfirmasi MEDIX tidak tersedia.', 'error');
             resolve(false); return;
         }
-        if (typeof medsysConfirmResolver === 'function') medsysConfirmResolver(false);
+        if (typeof medixConfirmResolver === 'function') medixConfirmResolver(false);
         let settled = false;
         const finish = value => {
             if (settled) return;
             settled = true;
-            if (medsysConfirmKeyHandler) { document.removeEventListener('keydown', medsysConfirmKeyHandler); medsysConfirmKeyHandler = null; }
-            if (medsysConfirmResolver === finish) medsysConfirmResolver = null;
+            if (medixConfirmKeyHandler) { document.removeEventListener('keydown', medixConfirmKeyHandler); medixConfirmKeyHandler = null; }
+            if (medixConfirmResolver === finish) medixConfirmResolver = null;
             modal.classList.add('hidden');
             document.body.classList.remove('overflow-hidden');
             resolve(Boolean(value));
         };
-        medsysConfirmResolver = finish;
+        medixConfirmResolver = finish;
         titleEl.textContent = options.title || 'Konfirmasi Tindakan';
         messageEl.textContent = String(message || 'Apakah Anda yakin ingin melanjutkan tindakan ini?');
         okBtn.textContent = options.okText || 'Ya, Lanjutkan';
@@ -4139,8 +4139,8 @@ function showConfirmDialog(message, options = {}) {
         okBtn.onclick = () => finish(true);
         cancelBtn.onclick = () => finish(false);
         modal.onclick = e => { if (e.target === modal) finish(false); };
-        medsysConfirmKeyHandler = e => { if (e.key === 'Escape') finish(false); else if (e.key === 'Enter') finish(true); };
-        document.addEventListener('keydown', medsysConfirmKeyHandler);
+        medixConfirmKeyHandler = e => { if (e.key === 'Escape') finish(false); else if (e.key === 'Enter') finish(true); };
+        document.addEventListener('keydown', medixConfirmKeyHandler);
         modal.classList.remove('hidden');
         document.body.classList.add('overflow-hidden');
         setTimeout(() => okBtn.focus(), 30);
@@ -4149,7 +4149,7 @@ function showConfirmDialog(message, options = {}) {
 
 
 
-function medsysSyncSidebarFooterAccount() {
+function medixSyncSidebarFooterAccount() {
     const nameEl = document.getElementById('sidebar-footer-name');
     const roleEl = document.getElementById('sidebar-footer-role');
     if (!nameEl || !roleEl) return;
@@ -4157,7 +4157,7 @@ function medsysSyncSidebarFooterAccount() {
     const sourceName = document.querySelector('#app-sidebar #sidebar-role-badge')?.parentElement?.querySelector('p.text-xs')?.textContent?.trim();
     const authName = (typeof currentUser !== 'undefined' && currentUser && (currentUser.nama || currentUser.name || currentUser.username)) ? (currentUser.nama || currentUser.name || currentUser.username) : sourceName;
     nameEl.textContent = authName || '-';
-    roleEl.textContent = role || 'Akun MEDSYS';
+    roleEl.textContent = role || 'Akun MEDIX';
 }
 
 async function logoutFirebase() {
@@ -4351,7 +4351,7 @@ async function logoutFirebase() {
         
         
                 console.log(
-                    "Session MEDSYS siap."
+                    "Session MEDIX siap."
                 );
         
         
@@ -5117,14 +5117,14 @@ function renderMaintenanceHistory() {
             }
         }
         
-        function applyMedsysTheme(theme) {
+        function applyMedixTheme(theme) {
             const body = document.getElementById('main-app-body');
             const themeIcon = document.getElementById('theme-icon');
-            const themeMeta = document.getElementById('medsys-theme-color');
+            const themeMeta = document.getElementById('medix-theme-color');
             const isDark = theme === 'dark';
             if (!body) return;
             body.classList.toggle('dark-mode', isDark);
-            localStorage.setItem('medsys_theme', isDark ? 'dark' : 'light');
+            localStorage.setItem('medix_theme', isDark ? 'dark' : 'light');
             if (themeMeta) themeMeta.setAttribute('content', isDark ? '#0b1220' : '#0f766e');
             if (themeIcon) { themeIcon.className = isDark ? 'fa-solid fa-moon text-lg text-slate-200' : 'fa-solid fa-sun text-lg text-amber-500'; const themeBtn = themeIcon.closest('button'); if (themeBtn) { themeBtn.title = isDark ? 'Beralih ke Mode Terang' : 'Beralih ke Mode Gelap'; themeBtn.setAttribute('aria-label', themeBtn.title); } }
         }
@@ -5132,7 +5132,7 @@ function renderMaintenanceHistory() {
         function toggleLightDarkMode() {
             const body = document.getElementById('main-app-body');
             const next = body && body.classList.contains('dark-mode') ? 'light' : 'dark';
-            applyMedsysTheme(next);
+            applyMedixTheme(next);
             setTimeout(() => {
                 renderGrafikDashboardDinamis();
                 renderGrafikTrenKerusakan();
@@ -5140,9 +5140,9 @@ function renderMaintenanceHistory() {
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            const savedTheme = localStorage.getItem('medsys_theme');
+            const savedTheme = localStorage.getItem('medix_theme');
             const themeIcon = document.getElementById('theme-icon');
-            applyMedsysTheme(savedTheme === 'dark' ? 'dark' : 'light');
+            applyMedixTheme(savedTheme === 'dark' ? 'dark' : 'light');
         });
         
         let dataBukuPetunjuk = [];
@@ -5223,7 +5223,7 @@ function renderMaintenanceHistory() {
             
             if(boxRole) boxRole.classList.remove('hidden');
             if(formLogin) formLogin.classList.add('hidden');
-            if(subtitle) subtitle.innerText = "MEDICAL EQUIPMENT MANAGEMENT SYSTEM";
+            if(subtitle) subtitle.innerText = "MEDICAL INVENTORY & MAINTENANCE EXCELLENCE";
         }
 
         async function validasiKredensialUser(e) {
@@ -5271,7 +5271,7 @@ function renderMaintenanceHistory() {
                 // ============================================
         
                 console.log(
-                    "Login MEDSYS berhasil:",
+                    "Login MEDIX berhasil:",
                     currentUser
                 );
         
@@ -5388,7 +5388,7 @@ function renderMaintenanceHistory() {
             } catch (error) {
         
                 console.error(
-                    "Login MEDSYS gagal:",
+                    "Login MEDIX gagal:",
                     error
                 );
         
@@ -5930,7 +5930,7 @@ function renderMaintenanceHistory() {
                 `⚠️ *Keluhan:* ${keluhan}\n` +
                 (ticketId ? `🎫 *Tiket:* ${ticketId}\n` : '') +
                 `🔴 *Status:* Dalam Perbaikan` +
-                `_Segera buka aplikasi MEDSYS untuk mengambil tindakan._`;
+                `_Segera buka aplikasi MEDIX untuk mengambil tindakan._`;
             const url = `https://api.telegram.org/bot${tokenBot}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(pesan)}&parse_mode=Markdown`;
 
             // Fire-and-forget dengan timeout. Tidak pernah menahan UI.
@@ -6713,34 +6713,34 @@ function renderMaintenanceHistory() {
             selUsr.innerHTML = `<option value="">-- PILIH USER --</option>` + listNamaSaksi.map(n => `<option value="${n}">${n}</option>`).join('') + `<option value="tambah-user-baru" class="text-blue-600 font-bold">+ Tambah User Baru</option>`;
         }
 
-        let medsysInputResolver = null;
-        let medsysInputKeyHandler = null;
+        let medixInputResolver = null;
+        let medixInputKeyHandler = null;
 
-        function showMedsysInputDialog(message, options = {}) {
+        function showMedixInputDialog(message, options = {}) {
             return new Promise(resolve => {
-                const modal = document.getElementById('medsys-input-dialog');
-                const field = document.getElementById('medsys-input-field');
-                const messageEl = document.getElementById('medsys-input-message');
-                const titleEl = document.getElementById('medsys-input-title');
-                const okBtn = document.getElementById('medsys-input-ok');
-                const cancelBtn = document.getElementById('medsys-input-cancel');
+                const modal = document.getElementById('medix-input-dialog');
+                const field = document.getElementById('medix-input-field');
+                const messageEl = document.getElementById('medix-input-message');
+                const titleEl = document.getElementById('medix-input-title');
+                const okBtn = document.getElementById('medix-input-ok');
+                const cancelBtn = document.getElementById('medix-input-cancel');
                 if (!modal || !field || !messageEl || !titleEl || !okBtn || !cancelBtn) {
-                    showToast('Komponen input MEDSYS tidak tersedia.', 'error');
+                    showToast('Komponen input MEDIX tidak tersedia.', 'error');
                     resolve(null);
                     return;
                 }
-                if (typeof medsysInputResolver === 'function') medsysInputResolver(null);
+                if (typeof medixInputResolver === 'function') medixInputResolver(null);
                 let settled = false;
                 const finish = value => {
                     if (settled) return;
                     settled = true;
-                    if (medsysInputKeyHandler) { document.removeEventListener('keydown', medsysInputKeyHandler); medsysInputKeyHandler = null; }
-                    if (medsysInputResolver === finish) medsysInputResolver = null;
+                    if (medixInputKeyHandler) { document.removeEventListener('keydown', medixInputKeyHandler); medixInputKeyHandler = null; }
+                    if (medixInputResolver === finish) medixInputResolver = null;
                     modal.classList.add('hidden');
                     document.body.classList.remove('overflow-hidden');
                     resolve(value);
                 };
-                medsysInputResolver = finish;
+                medixInputResolver = finish;
                 titleEl.textContent = options.title || 'Masukkan Data';
                 messageEl.textContent = String(message || 'Silakan masukkan data.');
                 okBtn.textContent = options.okText || 'Simpan';
@@ -6750,11 +6750,11 @@ function renderMaintenanceHistory() {
                 okBtn.onclick = () => finish(field.value.trim());
                 cancelBtn.onclick = () => finish(null);
                 modal.onclick = e => { if (e.target === modal) finish(null); };
-                medsysInputKeyHandler = e => {
+                medixInputKeyHandler = e => {
                     if (e.key === 'Escape') finish(null);
                     else if (e.key === 'Enter') { e.preventDefault(); finish(field.value.trim()); }
                 };
-                document.addEventListener('keydown', medsysInputKeyHandler);
+                document.addEventListener('keydown', medixInputKeyHandler);
                 modal.classList.remove('hidden');
                 document.body.classList.add('overflow-hidden');
                 setTimeout(() => { field.focus(); field.select(); }, 30);
@@ -6765,7 +6765,7 @@ function renderMaintenanceHistory() {
             const val = selectEl.value;
             if(val === 'tambah-teknisi-baru' || val === 'tambah-user-baru') {
                 const targetRoleName = (jenisRole === 'Teknisi') ? 'Teknisi' : 'User';
-                const namaBaru = await showMedsysInputDialog(`Masukkan Nama Lengkap ${targetRoleName} Baru:`, {
+                const namaBaru = await showMedixInputDialog(`Masukkan Nama Lengkap ${targetRoleName} Baru:`, {
                     title: `Tambah Nama ${targetRoleName}`,
                     okText: 'Gunakan Nama',
                     placeholder: `Nama lengkap ${targetRoleName}`
@@ -6875,56 +6875,56 @@ function renderMaintenanceHistory() {
         function toggleSidebarMenu(s) {
             const sb = document.getElementById('app-sidebar');
             const mainArea = document.getElementById('main-content-area');
-            const backdrop = document.getElementById('medsys-mobile-backdrop');
+            const backdrop = document.getElementById('medix-mobile-backdrop');
             if (!sb) return;
             const isDesktop = window.innerWidth >= 1024;
             if (isDesktop) {
-                const collapsed = document.body.classList.contains('medsys-sidebar-collapsed');
+                const collapsed = document.body.classList.contains('medix-sidebar-collapsed');
                 if (s === false) return;
                 const open = s === true ? true : collapsed;
-                document.body.classList.toggle('medsys-sidebar-collapsed', !open);
+                document.body.classList.toggle('medix-sidebar-collapsed', !open);
                 sb.classList.remove('-translate-x-full');
-                sb.classList.toggle('medsys-sidebar-open', open);
+                sb.classList.toggle('medix-sidebar-open', open);
                 if (mainArea) { mainArea.style.marginLeft = open ? '17rem' : '0rem'; mainArea.style.width = open ? 'calc(100% - 17rem)' : '100%'; }
                 if (backdrop) backdrop.classList.remove('show');
-                document.body.classList.remove('medsys-drawer-open');
+                document.body.classList.remove('medix-drawer-open');
                 return;
             }
-            const open = s === true ? true : (s === false ? false : !sb.classList.contains('medsys-sidebar-open'));
-            sb.classList.toggle('medsys-sidebar-open', open);
+            const open = s === true ? true : (s === false ? false : !sb.classList.contains('medix-sidebar-open'));
+            sb.classList.toggle('medix-sidebar-open', open);
             sb.classList.toggle('-translate-x-full', !open);
             if (mainArea) { mainArea.style.marginLeft = '0rem'; mainArea.style.width = '100%'; }
             if (backdrop) backdrop.classList.toggle('show', open);
-            document.body.classList.toggle('medsys-drawer-open', open);
+            document.body.classList.toggle('medix-drawer-open', open);
         }
 
-        function sinkronkanShellResponsiveMEDSYS() {
+        function sinkronkanShellResponsiveMEDIX() {
             const sb = document.getElementById('app-sidebar');
             const mainArea = document.getElementById('main-content-area');
-            const backdrop = document.getElementById('medsys-mobile-backdrop');
+            const backdrop = document.getElementById('medix-mobile-backdrop');
             if (!sb) return;
             if (window.innerWidth >= 1024) {
-                const collapsed = document.body.classList.contains('medsys-sidebar-collapsed');
+                const collapsed = document.body.classList.contains('medix-sidebar-collapsed');
                 sb.classList.remove('-translate-x-full');
-                sb.classList.remove('medsys-sidebar-open');
-                document.body.classList.remove('medsys-drawer-open');
+                sb.classList.remove('medix-sidebar-open');
+                document.body.classList.remove('medix-drawer-open');
                 if (backdrop) backdrop.classList.remove('show');
                 if (mainArea) { mainArea.style.marginLeft = collapsed ? '0rem' : '17rem'; mainArea.style.width = collapsed ? '100%' : 'calc(100% - 17rem)'; }
             } else {
-                document.body.classList.remove('medsys-sidebar-collapsed');
-                const open = sb.classList.contains('medsys-sidebar-open');
+                document.body.classList.remove('medix-sidebar-collapsed');
+                const open = sb.classList.contains('medix-sidebar-open');
                 sb.classList.toggle('-translate-x-full', !open);
                 if (mainArea) { mainArea.style.marginLeft = '0rem'; mainArea.style.width = '100%'; }
-                document.body.classList.toggle('medsys-drawer-open', open);
+                document.body.classList.toggle('medix-drawer-open', open);
                 if (backdrop) backdrop.classList.toggle('show', open);
             }
         }
 
-        window.addEventListener('resize', sinkronkanShellResponsiveMEDSYS);
+        window.addEventListener('resize', sinkronkanShellResponsiveMEDIX);
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
                 const sb = document.getElementById('app-sidebar');
-                if (window.innerWidth < 1024 && sb && sb.classList.contains('medsys-sidebar-open')) toggleSidebarMenu(false);
+                if (window.innerWidth < 1024 && sb && sb.classList.contains('medix-sidebar-open')) toggleSidebarMenu(false);
             }
         });
 
@@ -6987,11 +6987,11 @@ function renderMaintenanceHistory() {
         }
 
         // ============================================================
-        // SISTEM HAK AKSES MEDSYS v6
+        // SISTEM HAK AKSES MEDIX v6
         // Role menentukan preset awal, checkbox menentukan detail menu.
         // Hak akses UI tetap dilindungi oleh role + Firestore Rules.
         // ============================================================
-        const MEDSYS_ACCESS_PRESETS = {
+        const MEDIX_ACCESS_PRESETS = {
             Admin: {
                 dashboard: { read: true, edit: true },
                 master: { read: true, tambah: true, edit: true, hapus: true, import: true, export: true },
@@ -7019,7 +7019,7 @@ function renderMaintenanceHistory() {
         };
 
         function cloneAccessPreset(role) {
-            const preset = MEDSYS_ACCESS_PRESETS[role] || MEDSYS_ACCESS_PRESETS.User;
+            const preset = MEDIX_ACCESS_PRESETS[role] || MEDIX_ACCESS_PRESETS.User;
             return JSON.parse(JSON.stringify(preset));
         }
 
@@ -7033,7 +7033,7 @@ function renderMaintenanceHistory() {
                     if (typeof src[menu][action] === 'boolean') base[menu][action] = src[menu][action];
                 });
             });
-            // Kompatibilitas dengan struktur lama MEDSYS.
+            // Kompatibilitas dengan struktur lama MEDIX.
             if (src.master?.edit === true) base.master.edit = true;
             if (src.ticket?.edit === true) base.ticket.kerjakan = true;
             if (src.riwayat?.edit === true) base.riwayat.upload = true;
@@ -7045,7 +7045,7 @@ function renderMaintenanceHistory() {
             base.equipment.maintenance = !!(base.equipment.maintenance || base.equipment.edit);
             base.riwayat.read = !!(base.riwayat.read || base.riwayat.upload || base.riwayat.download || base.riwayat.hapus);
             base.akun.read = !!(base.akun.read || base.akun.edit || base.akun.nonaktifkan);
-            // Equipment wajib tersedia untuk Admin/Teknisi sesuai kebijakan MEDSYS terbaru.
+            // Equipment wajib tersedia untuk Admin/Teknisi sesuai kebijakan MEDIX terbaru.
             if (role === 'Admin' || role === 'Teknisi') base.equipment = { read: true, maintenance: true, edit: true };
             else base.equipment = { read: false, maintenance: false, edit: false };
 
@@ -7226,9 +7226,9 @@ function renderMaintenanceHistory() {
             if (password.length < 6) throw new Error('Password minimal 6 karakter.');
             let secondaryApp = null;
             try {
-                secondaryApp = firebase.app('medsysUserProvisioning');
+                secondaryApp = firebase.app('medixUserProvisioning');
             } catch (e) {
-                secondaryApp = firebase.initializeApp(firebaseConfig, 'medsysUserProvisioning');
+                secondaryApp = firebase.initializeApp(firebaseConfig, 'medixUserProvisioning');
             }
             const secondaryAuth = secondaryApp.auth();
             try {
@@ -7430,7 +7430,7 @@ function renderMaintenanceHistory() {
         async function hapusAkunUserOlehAdmin(userId, namaUser) {
             if (currentActiveRole !== 'Admin' || !izinMenu('akun', 'nonaktifkan')) return showToast('Anda tidak memiliki izin menonaktifkan akun.', 'error');
             if (!userId) return showToast('ID akun tidak valid.', 'error');
-            if (!await showConfirmDialog(`Nonaktifkan akun "${namaUser}"? Akun Auth tidak dapat dihapus dari browser admin, jadi profil akan dinonaktifkan agar tidak dapat login ke MEDSYS.`, { title: "Nonaktifkan Akun", okText: "Nonaktifkan", icon: "fa-user-slash" })) return;
+            if (!await showConfirmDialog(`Nonaktifkan akun "${namaUser}"? Akun Auth tidak dapat dihapus dari browser admin, jadi profil akan dinonaktifkan agar tidak dapat login ke MEDIX.`, { title: "Nonaktifkan Akun", okText: "Nonaktifkan", icon: "fa-user-slash" })) return;
             try {
                 await db.collection("users").doc(userId).set({
                     aktif: false,
@@ -7486,7 +7486,7 @@ function renderMaintenanceHistory() {
         function filterAlat() {
             // Legacy compatibility. Table filtering is handled by the universal Excel-style filters.
             initMasterTableNavigation();
-            if (window.medsysInitTableFilters) window.medsysInitTableFilters();
+            if (window.medixInitTableFilters) window.medixInitTableFilters();
         }
         
         function updateStats() {
@@ -7550,7 +7550,7 @@ function renderMaintenanceHistory() {
                     "Status Operasional": a.status || "-", "Tgl Kalibrasi Terakhir": tCal, "Habis Masa Berlaku": eCal, "Vendor Penguji": vdr 
                 };
             });
-            const ws = XLSX.utils.json_to_sheet(dClean); const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, "Master Aset Medis"); XLSX.writeFile(wb, `MEDSYS_DataAset_${new Date().toISOString().substring(0,10)}.xlsx`);
+            const ws = XLSX.utils.json_to_sheet(dClean); const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, "Master Aset Medis"); XLSX.writeFile(wb, `MEDIX_DataAset_${new Date().toISOString().substring(0,10)}.xlsx`);
         }
 
         async function hapAlatMasterFirebase(id, namaAlat) { if (!izinMenu('master', 'hapus')) { showToast('Anda tidak memiliki izin menghapus aset.', 'error'); return; } if(await showConfirmDialog(`Hapus aset "${namaAlat}" permanen?`, { title: "Hapus Aset Permanen", okText: "Ya, Hapus", icon: "fa-trash-can" })) { db.collection("dataAlat").doc(id).delete().then(() => showToast("Aset berhasil dihapus!", "success")); } }
@@ -7793,7 +7793,7 @@ function renderMaintenanceHistory() {
                     canvas.onpointercancel = stopDrawing;
                     canvas.onlostpointercapture = stopDrawing;
                     canvas.onpointerleave = e => { if (e.pointerType === 'mouse' && e.buttons === 0) stopDrawing(e); };
-                    canvas._medsysStopDrawing = stopDrawing;
+                    canvas._medixStopDrawing = stopDrawing;
                 });
             } catch(e) {
                 console.warn('Inisialisasi tanda tangan gagal:', e);
@@ -7891,7 +7891,7 @@ function renderMaintenanceHistory() {
                         @media print { body { padding: 0; } .no-print { display: none; } }
                     
 /* ============================================================
-   MEDSYS v14 - E-TICKET DETAIL WORKFLOW / APP POLISH
+   MEDIX v14 - E-TICKET DETAIL WORKFLOW / APP POLISH
    ============================================================ */
 .ticket-detail-sheet{position:fixed;inset:0;z-index:10050;display:flex;align-items:flex-end;justify-content:center;background:rgba(15,23,42,.42);backdrop-filter:blur(5px);opacity:0;pointer-events:none;transition:opacity .22s ease}
 .ticket-detail-sheet.show{opacity:1;pointer-events:auto}
@@ -7907,7 +7907,7 @@ function renderMaintenanceHistory() {
 @media (min-width:768px){.ticket-detail-sheet{align-items:center;padding:20px}.ticket-detail-card{border-radius:24px;max-height:88vh}}
 
 /* ============================================================
-   MEDSYS v13 - E-TICKET MOBILE APP POLISH
+   MEDIX v13 - E-TICKET MOBILE APP POLISH
    ============================================================ */
 .ticket-report-intro{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #fde68a;background:linear-gradient(135deg,#fffbeb,#fff7ed);border-radius:14px;margin-bottom:2px}
 .ticket-report-icon{width:34px;height:34px;flex:0 0 34px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:#fef3c7;color:#d97706;border:1px solid #fde68a}
@@ -7928,7 +7928,7 @@ function renderMaintenanceHistory() {
 }
 
 /* =========================================================
-   MEDSYS v15 — PROFESSIONAL RESPONSIVE SCROLL LAYER
+   MEDIX v15 — PROFESSIONAL RESPONSIVE SCROLL LAYER
    Page scroll = vertical. Dense data = local horizontal scroll.
    ========================================================= */
 html, body {
@@ -8068,7 +8068,7 @@ body { overflow-x: hidden !important; }
 }
 
 
-/* MEDSYS v17 — Responsive Master Asset Surface */
+/* MEDIX v17 — Responsive Master Asset Surface */
 @media (max-width:767px){
   #master-table-nav{display:none!important;}
   #master-table-scroll{max-height:none!important;overflow:visible!important;}
@@ -8321,16 +8321,16 @@ body { overflow-x: hidden !important; }
             };
         }
     
-(function medsysSidebarFooterObserver(){
-    if (window.medsysSidebarFooterObserverStarted) return;
-    window.medsysSidebarFooterObserverStarted = true;
+(function medixSidebarFooterObserver(){
+    if (window.medixSidebarFooterObserverStarted) return;
+    window.medixSidebarFooterObserverStarted = true;
     const start = () => {
         const sidebar = document.getElementById('app-sidebar');
         if (!sidebar) return;
-        medsysSyncSidebarFooterAccount();
+        medixSyncSidebarFooterAccount();
         const profile = sidebar.querySelector('#sidebar-role-badge')?.parentElement;
         if (profile) {
-            const mo = new MutationObserver(() => medsysSyncSidebarFooterAccount());
+            const mo = new MutationObserver(() => medixSyncSidebarFooterAccount());
             mo.observe(profile, {subtree:true, childList:true, characterData:true});
         }
     };
@@ -8339,8 +8339,8 @@ body { overflow-x: hidden !important; }
 </script>
 
 
-<!-- MEDSYS v11 MOBILE BOTTOM NAVIGATION -->
-<div id="medsys-mobile-bottom-nav" class="no-print" aria-label="Navigasi utama mobile">
+<!-- MEDIX v11 MOBILE BOTTOM NAVIGATION -->
+<div id="medix-mobile-bottom-nav" class="no-print" aria-label="Navigasi utama mobile">
   <button type="button" data-tab="dashboard" onclick="switchTab('dashboard')"><i class="fa-solid fa-house"></i><span>Home</span></button>
   <button type="button" data-tab="data-alat" onclick="switchTab('data-alat')"><i class="fa-solid fa-microscope"></i><span>Aset</span></button>
   <button type="button" data-tab="ticket-system" onclick="switchTab('ticket-system')"><i class="fa-solid fa-ticket"></i><span>E-Ticket</span></button>
@@ -8349,14 +8349,14 @@ body { overflow-x: hidden !important; }
 </div>
 
 
-<!-- MEDSYS v14: E-Ticket detail bottom sheet -->
+<!-- MEDIX v14: E-Ticket detail bottom sheet -->
 <div id="ticket-detail-sheet" class="ticket-detail-sheet" aria-hidden="true" onclick="tutupDetailTiket(event)">
   <section id="ticket-detail-card" class="ticket-detail-card" role="dialog" aria-modal="true" aria-labelledby="ticket-detail-title" onclick="event.stopPropagation()">
     <div class="ticket-detail-handle"></div>
     <div class="px-5 pb-5 pt-2">
       <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-3">
         <div>
-          <p class="text-[10px] uppercase tracking-wider font-black text-indigo-500">E-Ticket MEDSYS</p>
+          <p class="text-[10px] uppercase tracking-wider font-black text-indigo-500">E-Ticket MEDIX</p>
           <h3 id="ticket-detail-title" class="text-base font-black text-slate-900 mt-0.5">Detail Laporan Kerusakan</h3>
         </div>
         <button type="button" onclick="tutupDetailTiket()" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
@@ -8369,7 +8369,7 @@ body { overflow-x: hidden !important; }
 
 
 <script>
-/* MEDSYS STABLE 5 — universal Excel-like table filters */
+/* MEDIX STABLE 5 — universal Excel-like table filters */
 (function(){
   const STATE = new WeakMap();
   let popup = null;
@@ -8396,10 +8396,10 @@ body { overflow-x: hidden !important; }
       if(r.querySelector('td[colspan]')) return;
       let ok=true;
       for(const [col,set] of s.filters){ if(set && set.size && !set.has(cellText(r,col))) {ok=false;break;} }
-      r.dataset.medsysFilterHidden = ok ? '0' : '1';
+      r.dataset.medixFilterHidden = ok ? '0' : '1';
       r.style.display = ok ? '' : 'none';
     });
-    table.querySelectorAll('.medsys-filter-btn').forEach(b=>{
+    table.querySelectorAll('.medix-filter-btn').forEach(b=>{
       const i=Number(b.dataset.col), active=!!(s.filters.get(i)?.size);
       b.classList.toggle('has-filter',active); b.classList.toggle('active',active);
     });
@@ -8419,21 +8419,21 @@ body { overflow-x: hidden !important; }
   function openPopup(table,col,btn){
     closePopup(); activeTable=table; activeCol=col; const s=getState(table), selected=new Set(s.filters.get(col)||[]);
     const th=table.tHead?.rows[0]?.cells[col], title=norm(th?.innerText||'Kolom');
-    popup=document.createElement('div'); popup.className='medsys-filter-popup';
-    popup.innerHTML=`<div class="medsys-filter-head"><div class="medsys-filter-title"><span>Filter: ${escapeHtml(title)}</span><span class="text-[10px] opacity-60">${selected.size?selected.size+' dipilih':'Semua'}</span></div><input class="medsys-filter-search" placeholder="Cari nilai..."></div><div class="medsys-filter-actions"><button type="button" class="medsys-filter-action" data-act="all">Pilih semua</button><button type="button" class="medsys-filter-action" data-act="none">Kosongkan</button><button type="button" class="medsys-filter-action" data-act="az">A → Z</button><button type="button" class="medsys-filter-action" data-act="za">Z → A</button></div><div class="medsys-filter-values"></div><div class="medsys-filter-footer"><button type="button" class="medsys-filter-clear">Hapus filter</button><button type="button" class="medsys-filter-close">Terapkan</button></div>`;
+    popup=document.createElement('div'); popup.className='medix-filter-popup';
+    popup.innerHTML=`<div class="medix-filter-head"><div class="medix-filter-title"><span>Filter: ${escapeHtml(title)}</span><span class="text-[10px] opacity-60">${selected.size?selected.size+' dipilih':'Semua'}</span></div><input class="medix-filter-search" placeholder="Cari nilai..."></div><div class="medix-filter-actions"><button type="button" class="medix-filter-action" data-act="all">Pilih semua</button><button type="button" class="medix-filter-action" data-act="none">Kosongkan</button><button type="button" class="medix-filter-action" data-act="az">A → Z</button><button type="button" class="medix-filter-action" data-act="za">Z → A</button></div><div class="medix-filter-values"></div><div class="medix-filter-footer"><button type="button" class="medix-filter-clear">Hapus filter</button><button type="button" class="medix-filter-close">Terapkan</button></div>`;
     document.body.appendChild(popup); renderValues(''); positionPopup(btn);
-    popup.querySelector('.medsys-filter-search').addEventListener('input',e=>renderValues(e.target.value));
-    popup.querySelector('[data-act="all"]').onclick=()=>{ selected.clear(); values(table,col).forEach(v=>selected.add(v)); renderValues(popup.querySelector('.medsys-filter-search').value); };
-    popup.querySelector('[data-act="none"]').onclick=()=>{ selected.clear(); renderValues(popup.querySelector('.medsys-filter-search').value); };
+    popup.querySelector('.medix-filter-search').addEventListener('input',e=>renderValues(e.target.value));
+    popup.querySelector('[data-act="all"]').onclick=()=>{ selected.clear(); values(table,col).forEach(v=>selected.add(v)); renderValues(popup.querySelector('.medix-filter-search').value); };
+    popup.querySelector('[data-act="none"]').onclick=()=>{ selected.clear(); renderValues(popup.querySelector('.medix-filter-search').value); };
     popup.querySelector('[data-act="az"]').onclick=()=>sortColumn(table,col,false);
     popup.querySelector('[data-act="za"]').onclick=()=>sortColumn(table,col,true);
-    popup.querySelector('.medsys-filter-clear').onclick=()=>{ s.filters.delete(col); apply(table); closePopup(); };
-    popup.querySelector('.medsys-filter-close').onclick=()=>{ if(selected.size) s.filters.set(col,new Set(selected)); else s.filters.delete(col); apply(table); closePopup(); };
+    popup.querySelector('.medix-filter-clear').onclick=()=>{ s.filters.delete(col); apply(table); closePopup(); };
+    popup.querySelector('.medix-filter-close').onclick=()=>{ if(selected.size) s.filters.set(col,new Set(selected)); else s.filters.delete(col); apply(table); closePopup(); };
     function renderValues(q){
-      const box=popup.querySelector('.medsys-filter-values'), needle=norm(q).toLowerCase();
+      const box=popup.querySelector('.medix-filter-values'), needle=norm(q).toLowerCase();
       const vals=values(table,col).filter(v=>!needle||v.toLowerCase().includes(needle));
-      if(!vals.length){box.innerHTML='<div class="medsys-filter-empty">Tidak ada nilai yang cocok.</div>';return;}
-      box.innerHTML=vals.map(v=>`<label class="medsys-filter-value"><input type="checkbox" ${selected.has(v)?'checked':''} data-value="${escapeAttr(v)}"><span>${escapeHtml(v||'(Kosong)')}</span></label>`).join('');
+      if(!vals.length){box.innerHTML='<div class="medix-filter-empty">Tidak ada nilai yang cocok.</div>';return;}
+      box.innerHTML=vals.map(v=>`<label class="medix-filter-value"><input type="checkbox" ${selected.has(v)?'checked':''} data-value="${escapeAttr(v)}"><span>${escapeHtml(v||'(Kosong)')}</span></label>`).join('');
       box.querySelectorAll('input').forEach(cb=>cb.addEventListener('change',()=>{cb.checked?selected.add(cb.dataset.value):selected.delete(cb.dataset.value);}));
     }
   }
@@ -8448,58 +8448,58 @@ body { overflow-x: hidden !important; }
   function escapeHtml(v){return String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
   function escapeAttr(v){return escapeHtml(v);}
   function updateMobileLabel(table){
-    const bar=table.parentElement?.querySelector(':scope > .medsys-mobile-filter-bar'); if(!bar)return;
+    const bar=table.parentElement?.querySelector(':scope > .medix-mobile-filter-bar'); if(!bar)return;
     const n=getState(table).filters.size; const btn=bar.querySelector('button'); if(btn)btn.innerHTML=`<i class="fa-solid fa-filter"></i> Filter${n?' ('+n+')':''}`;
   }
-  function closeMobileFilterSheet(){ const el=document.getElementById('medsys-mobile-filter-sheet'); if(el)el.remove(); }
+  function closeMobileFilterSheet(){ const el=document.getElementById('medix-mobile-filter-sheet'); if(el)el.remove(); }
   function openMobileFilter(table){
     closePopup(); closeMobileFilterSheet();
     if(!table?.tHead?.rows?.[0]) return;
     const cols=Array.from(table.tHead.rows[0].cells).map((th,i)=>({i,title:norm(th.innerText)})).filter(x=>isFilterableHeader(x.title));
     const sheet=document.createElement('div');
-    sheet.id='medsys-mobile-filter-sheet'; sheet.className='medsys-mobile-filter-sheet';
-    sheet.innerHTML=`<div class="medsys-mobile-filter-backdrop"></div><section class="medsys-mobile-filter-panel" role="dialog" aria-modal="true" aria-label="Pilih kolom filter"><div class="medsys-mobile-filter-handle"></div><div class="flex items-center justify-between gap-3 px-4 pt-2 pb-3 border-b border-slate-200"><div><div class="text-[9px] uppercase tracking-wider font-black text-teal-600">MEDSYS • Filter Tabel</div><h3 class="text-sm font-black text-slate-900 mt-0.5">Pilih kolom yang ingin difilter</h3></div><button type="button" class="medsys-mobile-filter-close" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div><div class="p-3 grid grid-cols-2 gap-2 max-h-[58vh] overflow-y-auto">${cols.map(c=>`<button type="button" class="medsys-mobile-filter-col" data-col="${c.i}"><span>${escapeHtml(c.title)}</span><i class="fa-solid fa-chevron-right"></i></button>`).join('')}</div><div class="px-3 pb-3"><button type="button" class="medsys-mobile-filter-reset">Hapus semua filter</button></div></section>`;
+    sheet.id='medix-mobile-filter-sheet'; sheet.className='medix-mobile-filter-sheet';
+    sheet.innerHTML=`<div class="medix-mobile-filter-backdrop"></div><section class="medix-mobile-filter-panel" role="dialog" aria-modal="true" aria-label="Pilih kolom filter"><div class="medix-mobile-filter-handle"></div><div class="flex items-center justify-between gap-3 px-4 pt-2 pb-3 border-b border-slate-200"><div><div class="text-[9px] uppercase tracking-wider font-black text-teal-600">MEDIX • Filter Tabel</div><h3 class="text-sm font-black text-slate-900 mt-0.5">Pilih kolom yang ingin difilter</h3></div><button type="button" class="medix-mobile-filter-close" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div><div class="p-3 grid grid-cols-2 gap-2 max-h-[58vh] overflow-y-auto">${cols.map(c=>`<button type="button" class="medix-mobile-filter-col" data-col="${c.i}"><span>${escapeHtml(c.title)}</span><i class="fa-solid fa-chevron-right"></i></button>`).join('')}</div><div class="px-3 pb-3"><button type="button" class="medix-mobile-filter-reset">Hapus semua filter</button></div></section>`;
     document.body.appendChild(sheet);
-    sheet.querySelector('.medsys-mobile-filter-backdrop').onclick=closeMobileFilterSheet;
-    sheet.querySelector('.medsys-mobile-filter-close').onclick=closeMobileFilterSheet;
-    sheet.querySelector('.medsys-mobile-filter-reset').onclick=()=>{ if(window.medsysClearTableFilters)window.medsysClearTableFilters(table.id); closeMobileFilterSheet(); };
-    sheet.querySelectorAll('.medsys-mobile-filter-col').forEach(b=>b.onclick=()=>{
-      const col=Number(b.dataset.col); const anchor=table.tHead.rows[0].cells[col]?.querySelector('.medsys-filter-btn');
+    sheet.querySelector('.medix-mobile-filter-backdrop').onclick=closeMobileFilterSheet;
+    sheet.querySelector('.medix-mobile-filter-close').onclick=closeMobileFilterSheet;
+    sheet.querySelector('.medix-mobile-filter-reset').onclick=()=>{ if(window.medixClearTableFilters)window.medixClearTableFilters(table.id); closeMobileFilterSheet(); };
+    sheet.querySelectorAll('.medix-mobile-filter-col').forEach(b=>b.onclick=()=>{
+      const col=Number(b.dataset.col); const anchor=table.tHead.rows[0].cells[col]?.querySelector('.medix-filter-btn');
       closeMobileFilterSheet();
       if(anchor) openPopup(table,col,anchor);
     });
   }
 
   function decorateTable(table){
-    if(!table.tHead || table.dataset.medsysFiltersReady==='1') return;
-    table.dataset.medsysFiltersReady='1'; table.classList.add('medsys-filterable-table');
+    if(!table.tHead || table.dataset.medixFiltersReady==='1') return;
+    table.dataset.medixFiltersReady='1'; table.classList.add('medix-filterable-table');
     Array.from(table.tHead.rows[0].cells).forEach((th,i)=>{
       if(!isFilterableHeader(th.innerText)) return;
-      th.classList.add('medsys-filter-th');
-      const b=document.createElement('button'); b.type='button'; b.className='medsys-filter-btn'; b.dataset.col=i; b.title='Filter kolom'; b.setAttribute('aria-label','Filter '+norm(th.innerText)); b.innerHTML='<i class="fa-solid fa-filter"></i>';
+      th.classList.add('medix-filter-th');
+      const b=document.createElement('button'); b.type='button'; b.className='medix-filter-btn'; b.dataset.col=i; b.title='Filter kolom'; b.setAttribute('aria-label','Filter '+norm(th.innerText)); b.innerHTML='<i class="fa-solid fa-filter"></i>';
       b.addEventListener('click',e=>{e.stopPropagation();openPopup(table,i,b);}); th.appendChild(b);
     });
     const host=table.parentElement;
-    if(host && !host.querySelector(':scope > .medsys-mobile-filter-bar')){
-      const bar=document.createElement('div'); bar.className='medsys-mobile-filter-bar no-print';
-      bar.innerHTML='<button type="button" class="medsys-mobile-filter-btn"><i class="fa-solid fa-filter"></i> Filter</button>';
+    if(host && !host.querySelector(':scope > .medix-mobile-filter-bar')){
+      const bar=document.createElement('div'); bar.className='medix-mobile-filter-bar no-print';
+      bar.innerHTML='<button type="button" class="medix-mobile-filter-btn"><i class="fa-solid fa-filter"></i> Filter</button>';
       bar.querySelector('button').onclick=()=>openMobileFilter(table);
       host.insertBefore(bar,table);
     }
     observeBody(table); apply(table);
   }
   function observeBody(table){
-    if(table.dataset.medsysObserver==='1') return; table.dataset.medsysObserver='1';
-    Array.from(table.tBodies||[]).forEach(tb=>new MutationObserver(()=>{clearTimeout(tb._medsysTimer);tb._medsysTimer=setTimeout(()=>apply(table),0);}).observe(tb,{childList:true}));
+    if(table.dataset.medixObserver==='1') return; table.dataset.medixObserver='1';
+    Array.from(table.tBodies||[]).forEach(tb=>new MutationObserver(()=>{clearTimeout(tb._medixTimer);tb._medixTimer=setTimeout(()=>apply(table),0);}).observe(tb,{childList:true}));
   }
   function init(){ document.querySelectorAll('table').forEach(decorateTable); }
-  document.addEventListener('click',e=>{if(popup&&!popup.contains(e.target)&&!e.target.closest('.medsys-filter-btn'))closePopup();});
+  document.addEventListener('click',e=>{if(popup&&!popup.contains(e.target)&&!e.target.closest('.medix-filter-btn'))closePopup();});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closePopup();});
-  window.addEventListener('resize',()=>{if(popup&&activeTable){const btn=activeTable.tHead.rows[0].cells[activeCol]?.querySelector('.medsys-filter-btn');if(btn)positionPopup(btn);}});
-  window.medsysSetTableFilter=function(tableId,col,vals){ const table=document.getElementById(tableId); if(!table)return; const arr=Array.isArray(vals)?vals:[]; getState(table).filters.set(Number(col),new Set(arr.map(norm))); apply(table); };
-  window.medsysClearTableFilters=function(tableId){ const table=document.getElementById(tableId); if(!table)return; getState(table).filters.clear(); apply(table); };
-  window.medsysSortTableColumn=function(tableId,col,desc){ const table=document.getElementById(tableId); if(!table)return; sortColumn(table,Number(col),!!desc); };
-  window.medsysInitTableFilters=init;
+  window.addEventListener('resize',()=>{if(popup&&activeTable){const btn=activeTable.tHead.rows[0].cells[activeCol]?.querySelector('.medix-filter-btn');if(btn)positionPopup(btn);}});
+  window.medixSetTableFilter=function(tableId,col,vals){ const table=document.getElementById(tableId); if(!table)return; const arr=Array.isArray(vals)?vals:[]; getState(table).filters.set(Number(col),new Set(arr.map(norm))); apply(table); };
+  window.medixClearTableFilters=function(tableId){ const table=document.getElementById(tableId); if(!table)return; getState(table).filters.clear(); apply(table); };
+  window.medixSortTableColumn=function(tableId,col,desc){ const table=document.getElementById(tableId); if(!table)return; sortColumn(table,Number(col),!!desc); };
+  window.medixInitTableFilters=init;
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
   const mo=new MutationObserver(()=>init());
   document.addEventListener('DOMContentLoaded',()=>mo.observe(document.body,{childList:true,subtree:true}),{once:true});
